@@ -103,6 +103,10 @@ To use the assets directly in your own page, load them in this order:
 
 Optional modules — readability probing, scroll chrome, and context menus — are documented in `references/assets/README.md` with their own loading conditions. `tests/index.html` is a component gallery you can open directly in a browser.
 
+## Optional companion: Liquid Glass Studio
+
+[Liquid Glass Studio](https://invisible51644.github.io/liquid-glass-studio/) is a standalone browser tool for tuning the glass materials used by this skill: refraction, dispersion, blur, edge treatment, shape, and motion, with live diagnostics and side-by-side presets. It requires no installation and is not part of the skill archive.
+
 ## Scope and limitations
 
 - **Web approximation, not a native port.** The skill describes how to approximate Apple's visual language in HTML/CSS/JS. It does not generate SwiftUI, UIKit, or native applications, and it is not affiliated with or endorsed by Apple.
