@@ -17,16 +17,16 @@ The directory name must match the `name` field in `SKILL.md` (`ios-ui`). Nesting
 
 Download both files from the latest GitHub release:
 
-- `ios-ui-skill-v3.2.0-minimal.zip` — the installable skill (47 files)
-- `ios-ui-skill-v3.2.0-minimal.zip.sha256` — checksum
+- `ios-ui-skill-v3.3.0-candidate-minimal.zip` — the installable skill (47 files)
+- `ios-ui-skill-v3.3.0-candidate-minimal.zip.sha256` — checksum
 
 Verify and unpack:
 
 ```bash
-shasum -a 256 -c ios-ui-skill-v3.2.0-minimal.zip.sha256
+shasum -a 256 -c ios-ui-skill-v3.3.0-candidate-minimal.zip.sha256
 
 mkdir -p ~/.claude/skills
-unzip ios-ui-skill-v3.2.0-minimal.zip -d ~/.claude/skills
+unzip ios-ui-skill-v3.3.0-candidate-minimal.zip -d ~/.claude/skills
 
 ls ~/.claude/skills/ios-ui/SKILL.md
 ```

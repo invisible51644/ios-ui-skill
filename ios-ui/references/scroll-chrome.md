@@ -1,10 +1,10 @@
-# 可选滚动驱动导航
+# Optional scroll-driven navigation
 
-只在有长内容、沉浸阅读与真实悬浮导航时加载。频繁切区的工作台、编辑页、桌面侧栏通常保持展开。Apple 的 onScrollDown 是启用选项，不是每个 Tab Bar 的义务；本模块为 Web 行为模型，不宣称原生动画逐帧复刻。
+Load only when there is long content, immersive reading and genuine floating navigation. Workbenches that switch sections frequently, editor pages and desktop sidebars usually stay expanded. Apple's onScrollDown is an opt-in option, not an obligation for every Tab Bar; this module is a Web behavior model and does not claim a frame-by-frame replica of the native animation.
 
-## 接线
+## Wiring
 
-加载 `ios-ui-kit.css`、`ios-scroll-chrome.js`；如需玻璃另加载引擎。完整独立示例见 [scroll.html](../tests/scroll.html)。
+Load `ios-ui-kit.css` and `ios-scroll-chrome.js`; load the engine separately if you need glass. A complete standalone example is in [scroll.html](../tests/scroll.html).
 
 ```html
 <nav id="dock" class="ios-scroll-chrome lg-lens lg-lens--rounded" aria-label="栏目" data-glass-ignore>
@@ -25,13 +25,13 @@ const chrome = IOSScrollChrome.attach(document.querySelector('#dock'), {
 </script>
 ```
 
-## 行为契约
+## Behavior contract
 
-- 默认连续下滚40px且离顶超过96px才收缩；反向12px展开；<.8px 单次抖动忽略，方向反转重新累计；距顶部32px内展开，过量回弹读数夹在有效区间。
-- 由真实弹簧积分（k220、阻尼27、步长上限25ms）改变容器宽度；图标不做 scaleX。展开列表先淡出，紧凑当前项随后淡入，避免中间帧两套文字重叠。宽度可被新目标打断，无动画锁；改变尺寸会由引擎 ResizeObserver 重建光学边界。
-- `prefers-reduced-motion` 或 `data-reduced-motion=true` 跳过弹簧。隐藏组使用 inert 与 aria-hidden；焦点进入紧凑按钮会展开，激活后焦点转到已选栏目。紧凑态必须有显式“展开全部栏目”名称。
-- 模块写 `--chrome-progress` 与 `--chrome-edge`。边缘值距顶部/底部32px内趋于0，仅用于内容与固定导航之间的局部隔离层；不要渐隐正文或整个可点击控件。外部边缘层不放在裁切的玻璃内，不阻断点击；强度按背景调整。
-- 固定定位使用底部与左右安全区、`--kb-offset`。内容 padding-bottom 使用 `calc(var(--floating-bottom-h,82px) + 38px)`。保留固定高度、只变宽度，避免留白与滚动阈值形成反馈。
-- 需要软键盘时与 `IOSUIKit.initChromeObservers` 联用；断点隐藏导航或卸载页面时调用 destroy。禁用后保留静态展开导航。不要把自动收缩作为节省所有标签空间的借口。
+- By default the bar collapses only after 40px of continuous downward scrolling and more than 96px from the top; 12px in the reverse direction expands it; a single jitter under .8px is ignored, and a direction reversal restarts accumulation; within 32px of the top it expands, and overscroll readings are clamped to the valid range.
+- Container width is driven by a real spring integration (k220, damping 27, step cap 25ms); icons are not scaled with scaleX. The expanded list fades out first, then the compact current item fades in, avoiding two sets of text overlapping in intermediate frames. The width can be interrupted by a new target with no animation lock; a size change makes the engine rebuild the optical boundary via ResizeObserver.
+- `prefers-reduced-motion` or `data-reduced-motion=true` skips the spring. The hidden group uses inert and aria-hidden; focus entering the compact button expands the bar, and after activation focus moves to the selected section. The compact state must have an explicit "Expand all sections" name.
+- The module writes `--chrome-progress` and `--chrome-edge`. The edge value approaches 0 within 32px of the top/bottom and is only for a local isolation layer between content and fixed navigation; do not fade the body text or an entire clickable control. The external edge layer sits outside the clipped glass and does not block clicks; its strength adapts to the background.
+- Fixed positioning uses the bottom and left/right safe areas and `--kb-offset`. Content padding-bottom uses `calc(var(--floating-bottom-h,82px) + 38px)`. Keep the height fixed and change only the width, to avoid feedback between blank space and the scroll threshold.
+- When the software keyboard is needed, pair it with `IOSUIKit.initChromeObservers`; call destroy when a breakpoint hides the navigation or the page unloads. When disabled, keep a static expanded navigation. Do not use automatic collapse as an excuse to save space on every tab.
 
-调阈值是情境决策；必须验证微滚动、反向与快速换向、嵌套滚动源、Tab键、末行避让和降低动态。真机触摸、浏览器动态工具栏与硬件帧率另行验证。
+Tuning thresholds is a contextual decision; you must verify micro-scrolling, reverse and rapid direction changes, nested scroll sources, the Tab key, avoidance of the last row, and Reduce Motion. Real-device touch, the browser's dynamic toolbar and hardware frame rate are verified separately.

@@ -1,10 +1,10 @@
-# 玻璃前景局部可读性
+# Local foreground readability on glass
 
-在前景实际被穿行图文干扰时读。背景字可辨认、折射明显不自动构成问题。
+Read this when the foreground is actually disturbed by text and graphics passing behind it. Legible background text and pronounced refraction do not automatically constitute a problem.
 
-## 最小补偿 `[DEFAULT]`
+## Minimal compensation `[DEFAULT]`
 
-先保留原引擎整体亮暗前景滞后，再按需要标记真正需要保护的文字或图标：
+First keep the original engine's overall light/dark foreground lag, then mark only the text or icons that genuinely need protection:
 
 ```html
 <span data-lg-readable>编辑</span>
@@ -13,20 +13,20 @@
 <!-- 在液态玻璃首次 mount 之前加载；不需调用初始化 -->
 ```
 
-每次实际光学帧后读取该前景区域下的 WebGL 合成像素；转换 sRGB 到线性亮度，比较黑/白前景的最差采样对比度。原前景仍达阈值时保持颜色；两种前景都不能满足时，才二分计算局部保护底色 alpha。小文字目标4.5，大图标3；若大字满足 WCAG 大文本定义，可用图标阈值，但不要只凭视觉觉得“大”。保护背景仅覆盖该 run 加少量软边，无第二层玻璃，无全局加厚、无降低折射幅度。
+After every actual optical frame, read the WebGL composited pixels under that foreground region; convert sRGB to linear luminance, and compare the worst sampled contrast of the black and white foregrounds. If the original foreground still meets the threshold, keep its color; only when neither foreground can meet it, compute the alpha of the local protective backing by bisection. Small text targets 4.5, large icons 3; if large text meets the WCAG definition of large text, the icon threshold may be used, but do not judge "large" by eye alone. The protective background covers only that run plus a small soft edge, with no second layer of glass, no global thickening, and no reduction of refraction amplitude.
 
-组件 CSS 提供局部 `::before` 保护。将标记加在紧包文字/图标的 inline-flex/span 上，不加在整个 Tab 栏或大面积内容容器上。现有元素若已使用伪元素，应增加内层 span。需要保留彩色前景时自行验证其真实对比度，不能同时依赖此黑白前景检测并用更高优先级 CSS 改颜色。
+The component CSS provides local `::before` protection. Put the marker on the inline-flex/span that tightly wraps the text/icon, not on an entire Tab bar or a large content container. If an existing element already uses a pseudo-element, add an inner span. When a colored foreground must be retained, verify its real contrast yourself; you cannot rely on this black/white foreground detection while also changing the color with higher-specificity CSS.
 
-## 检测边界 `[MUST]`
+## Detection limits `[MUST]`
 
-- 采样每区域约8×12点，使用已折射/模糊/色散后的像素；输出 `diagnostic.readability` 的 before/after 是**离散采样与局部底色合成估计**，不是文字每个像素的可访问性证明。
-- 不能从背景平均亮度推断密集黑白交错区域的最差对比度。局部采样仍可能漏掉细线或小字，交付时检查滚动最坏帧。
-- 局部区域每帧 readPixels 会同步 GPU；仅标必要的小型前景，不用于几十个数据标签。背景图片跨域、视频、复杂SVG或变换可能未被原DOM采样器完整捕获，必须对照实际画面。
-- 无 WebGL 时保留 CSS/实体回退，并人工验证前景；降低透明度时局部底色隐藏、恢复实体材质前景。不要把原本无干扰的每个控件都强制加底。
+- Sampling takes about 8×12 points per region, using pixels after refraction/blur/dispersion; the before/after output in `diagnostic.readability` is a **discrete sampling and local backing composite estimate**, not a proof of accessibility for every pixel of the text.
+- The worst contrast of a dense black-and-white alternating region cannot be inferred from the background's average luminance. Local sampling can still miss thin lines or small text; check the worst scrolling frame at delivery.
+- readPixels on a local region synchronizes the GPU every frame; mark only the necessary small foregrounds, not dozens of data labels. Cross-origin background images, video, complex SVG, or transforms may not be fully captured by the original DOM sampler, and must be compared against the actual rendering.
+- Without WebGL, keep the CSS/solid fallback and verify the foreground manually; under Reduce Transparency the local backing is hidden and the solid material foreground is restored. Do not force a backing onto every control that had no interference to begin with.
 
-[optics.html](../tests/optics.html) 含明暗交界、彩色图形、密集文字，便于对照补偿区域与未补偿区域。
+[optics.html](../tests/optics.html) contains light/dark boundaries, colored graphics, and dense text, making it easy to compare compensated regions with uncompensated regions.
 
 
-## 保留语义色的菜单前景
+## Menu foregrounds that retain semantic color
 
-菜单危险项使用 `data-lg-readable="color"`（文字4.5:1）或 `"color-icon"`（必要图形3:1）。`assessColor` 保留实际前景 RGB，不把红色自动切为黑白；当前采样已达阈值则不加底，未达阈值时在黑/白局部底中选择所需 alpha 更小的可行方案。底色范围仍只围绕当前文字或图标，不加厚全盘玻璃。旧 `assess` 黑/白策略与原有读屏语义不变，离散像素采样仍不是完整可访问性认证。
+Destructive menu items use `data-lg-readable="color"` (text 4.5:1) or `"color-icon"` (essential graphics 3:1). `assessColor` retains the actual foreground RGB and does not automatically switch red to black or white; if the current sampling already meets the threshold, no backing is added, and if it does not, the feasible option requiring the smaller alpha is chosen from the black/white local backings. The backing extent still surrounds only the current text or icon, and the glass is not thickened across the board. The legacy `assess` black/white strategy and the existing screen-reader semantics are unchanged; discrete pixel sampling is still not complete accessibility certification.

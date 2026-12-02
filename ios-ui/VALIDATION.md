@@ -1,6 +1,13 @@
 # 验证范围与证据
 
-> **分发说明（安装包）**：本文引用的 `tests/evidence/`、`tests/baseline/`、`tests/*.mjs` 与 `scripts/` 仅存在于完整开发工作区，不随 `ios-ui-skill-v3.2.0-minimal.zip` 安装包分发。在安装包内这些引用点为空，属设计内行为，不影响 Skill 运行；如需复跑证据与自动化检查，请改用完整开发包 `ios-ui-skill-v3.2.0-switch-tempo-crystal.zip`。
+> **分发说明（安装包）**：本文引用的 `tests/evidence/`、`tests/baseline/`、`tests/*.mjs` 与 `scripts/` 仅存在于完整开发工作区，不随 `ios-ui-skill-v3.3.0-candidate-minimal.zip` 安装包分发。在安装包内这些引用点为空，属设计内行为，不影响 Skill 运行；如需复跑证据与自动化检查，请改用完整开发包 `ios-ui-skill-v3.3.0-candidate-switch-tempo-crystal.zip`。
+
+## 2026-12-02 · english-edition.1（语言层更新）
+
+- `SKILL.md` 与 16 份面向 Agent 的 `references/*.md` 已译为英文；`[MUST]` / `[DEFAULT]` / `[CONTEXTUAL]` 数量、代码块、行内代码、链接路径与数值经脚本逐文件比对一致。
+- 所有非 Markdown 运行资产（175 文件）与 v3.2.0-candidate 逐字节一致；光学、几何、物理与默认参数未改动。
+- 因此下文的 757/757 浏览器结果仍适用于本版本；本轮未重复运行浏览器套件，只做翻译一致性、打包完整性与中英文生成对照。
+- 中文原文保留在 `docs/zh-CN/` 与标签 `v3.2.0-candidate`，不作为第二个 Skill 分发。
 
 ## 2026-12-02 · switch-tempo-crystal.1
 

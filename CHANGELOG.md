@@ -11,6 +11,14 @@ AIGC:
 
 # CHANGELOG
 
+## 2026-12-02 · 英文版 Skill（english-edition.1）
+
+- `ios-ui/SKILL.md` 与 `references/` 下 16 份 Agent 技术指南翻译为英文；`[MUST]` / `[DEFAULT]` / `[CONTEXTUAL]` 数量与位置、数值、代码标识符、文件路径、链接目标一致。
+- 新增语言条款：指令为英文，生成界面与文案的语言遵循用户要求。
+- 所有 JS/CSS/光学引擎/动效参数未改动；脚本级哈希前后对比通过。
+- 中文原文保留在 `docs/zh-CN/ios-ui/`，并可从标签 `v3.2.0-candidate` 获取；不创建第二个 Skill。
+- 版本升至 `3.3.0-candidate`，重新构建两个发布包；安装包条目数保持 47。
+
 ## 2026-12-02 · 公开发布准备（Git 仓库与英文文档）
 
 - 新增英文 `README.md` 与 `INSTALL.md`：项目定位、安装、验证、限制与示例；原中文工作区 README 留存于 `docs/internal-readme-zh-2026-12-02.md`（不随公开仓库分发）。

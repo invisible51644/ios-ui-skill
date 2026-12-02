@@ -4,7 +4,7 @@ An [Agent Skill](https://agentskills.io/) for building, refining, and auditing i
 
 The skill ships as plain Markdown plus a small set of browser-ready JavaScript and CSS files. There is no build step, no package manager, and no network access at runtime. Copy the folder into an agent's skills directory and it is installed.
 
-> Status: **v3.2.0-candidate**. The rule set and asset API are usable, but this is a candidate release rather than a final 3.2.0.
+> Status: **v3.3.0-candidate**. The rule set and asset API are usable, but this is a candidate release rather than a final 3.3.0.
 
 ---
 
@@ -43,11 +43,11 @@ The assets are ordinary `<script>` and `<link>` files. They do not import a fram
 
 ### From a release archive (recommended)
 
-Download `ios-ui-skill-v3.2.0-minimal.zip` from the [latest release](../../releases/latest), then unpack it into your agent's skills directory:
+Download `ios-ui-skill-v3.3.0-candidate-minimal.zip` from the [latest release](../../releases/latest), then unpack it into your agent's skills directory:
 
 ```bash
 mkdir -p ~/.claude/skills
-unzip ios-ui-skill-v3.2.0-minimal.zip -d ~/.claude/skills
+unzip ios-ui-skill-v3.3.0-candidate-minimal.zip -d ~/.claude/skills
 # Result: ~/.claude/skills/ios-ui/SKILL.md
 ```
 
@@ -56,7 +56,7 @@ For a single project, use `.claude/skills/` in that project instead. Other agent
 Verify the archive before unpacking:
 
 ```bash
-shasum -a 256 -c ios-ui-skill-v3.2.0-minimal.zip.sha256
+shasum -a 256 -c ios-ui-skill-v3.3.0-candidate-minimal.zip.sha256
 ```
 
 ### From source
@@ -111,9 +111,9 @@ Optional modules — readability probing, scroll chrome, and context menus — a
 
 - **Web approximation, not a native port.** The skill describes how to approximate Apple's visual language in HTML/CSS/JS. It does not generate SwiftUI, UIKit, or native applications, and it is not affiliated with or endorsed by Apple.
 - **No Apple proprietary assets.** The package contains no SF Symbols export, system font files, or Apple design resources. Icons are an inline registry derived from Lucide (ISC) and Feather (MIT); Apple names are used descriptively only.
-- **The instruction set is currently written in Simplified Chinese.** Agents read it directly; an English edition is not included in this release.
+- **Instructions are in English.** The generated interface and its copy must follow the user's requested language; the skill does not force English UI text.
 - **Not every environment is covered by automation.** `VALIDATION.md` separates checks that were actually run from items that still need a physical device, and the package does not claim the latter.
-- **Candidate status.** Interfaces may change before 3.2.0 final.
+- **Candidate status.** Interfaces may change before 3.3.0 final.
 
 ## Repository layout
 

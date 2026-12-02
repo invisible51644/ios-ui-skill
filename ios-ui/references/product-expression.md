@@ -1,11 +1,11 @@
-# 产品表达与信息密度
+# Product expression and information density
 
-应用内工具、记录、浏览或编辑页面需要决定标题、品牌与说明文案时读。
+Read this when an in-app tool, record, browse, or edit page needs to decide on its title, branding, and explanatory copy.
 
-`[DEFAULT]` 页面标题表达当前位置或对象，按钮写动作；默认不附加品牌字标、英文眉标、营销口号、赞美产品的副标题或重复当前内容的说明。没有具体内容时不要为了填版增加模块。
+`[DEFAULT]` A page title expresses the current location or object; buttons state the action. By default, do not append a brand wordmark, an English eyebrow label, a marketing tagline, a subtitle praising the product, or an explanation that repeats the current content. When there is no substantive content, do not add modules just to fill the layout.
 
-判断额外文字是否有用：它是否帮助识别身份、理解数据口径、完成任务、避免错误或恢复失败？若只是重复标题或展示语气，可省略。例如“本周活动 / 每一步都让你更好”通常只需要“本周活动”；“平均心率 / 不含暂停时段”中的口径说明应保留。
+Judge whether extra text is useful: does it help identify identity, understand the data's basis, complete the task, avoid errors, or recover from failure? If it merely repeats the title or only sets a tone, it can be omitted. For example, "This week's activity / Every step makes you better" usually only needs "This week's activity"; the note on the data basis in "Average heart rate / excludes paused periods" should be kept.
 
-`[CONTEXTUAL]` 品牌首页、账户切换、对外分享、信任来源与产品识别可以展示品牌；引导、复杂比较、异常解释可以使用副标题、图示和多字段卡片。不要把“克制”理解为只剩一个数字，也不要将某张设置页的稀疏程度用于交易或健康分析。
+`[CONTEXTUAL]` Brand home pages, account switching, external sharing, trust sources, and product identification may display branding; onboarding, complex comparisons, and exception explanations may use subtitles, diagrams, and multi-field cards. Do not read "restraint" as leaving only a single number, and do not apply the sparseness of one settings page to a trading or health analysis screen.
 
-`[MUST]` 不凭空编造机构背书、状态、数据或解释。原型数据明确标示；单位、时间范围、相对比较的基准必须能被用户理解。
+`[MUST]` Do not fabricate institutional endorsements, status, data, or explanations. Prototype data must be clearly marked; units, time ranges, and the basis for relative comparisons must be understandable to the user.

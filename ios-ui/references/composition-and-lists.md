@@ -1,14 +1,14 @@
-# 构图、层级节奏与列表分工（Composition & Lists）
+# Composition, Hierarchy Rhythm, and List Division of Labour (Composition & Lists)
 
-- **加载条件**：规划页面总体结构、次级延伸章节、单列/双列排列、分组表单、列表信息密度或同心圆角时读取。
-- **跳过条件**：仅调整局部配色、单个按钮状态或纯 WebGL 参数时跳过。
+- **Load when**: planning the overall page structure, secondary extension sections, single-column or two-column arrangement, grouped forms, list information density, or concentric corner radius.
+- **Skip when**: only adjusting local colour, a single button state, or pure WebGL parameters.
 
 ---
 
-## 1. 第一原则：视觉结构服从内容结构 `[MUST]`
+## 1. First principle: visual structure follows content structure `[MUST]`
 
-- **禁止让内容迁就僵化模板**：既不得把所有页面强行做成相同单列或均质化多卡 SaaS 宫格，也不得为追求“形式统一”给没有延伸内容的页面硬切灰底、或把不等高/宽图表硬塞进窄列。
-- **UI 层与内容层贯通分离**：业务正文、品牌视觉与列表放入全屏滚动内容区 `#glass-scene`，让悬浮玻璃顶/底栏自然浮于其上；不得用不透明纯色顶/底栏把画面上下硬夹出黑边裁切（Letterboxing）。
+- **Do not make content fit a rigid template**: neither force every page into the same single column or a homogenised multi-card SaaS tile grid, nor, in pursuit of "formal consistency", hard-cut a grey background onto a page that has no extension content, or cram charts of unequal height or width into a narrow column.
+- **UI layer and content layer stay separate but continuous**: business body copy, brand visuals, and lists go into the full-screen scrolling content area `#glass-scene`, so the floating glass top and bottom bars float naturally above it; do not use an opaque solid top or bottom bar to clamp black bands onto the top and bottom of the frame (Letterboxing).
 
 ```css
 .app-content {
@@ -21,53 +21,53 @@
 
 ---
 
-## 2. 四型基础构图选型 `[CONTEXTUAL]`
+## 2. Choosing among the four base composition archetypes `[CONTEXTUAL]`
 
-按页面任务模型与视口尺寸类择一或分区混用：
+Choose one, or mix them by section, according to the page's task model and viewport size class:
 
-| 构图范式 | 适用场景 | 画布与实体组合 | 不适用反例（何时切换） |
+| Composition archetype | Where it applies | Canvas and surface combination | Counter-example where it does not apply (when to switch) |
 |---|---|---|---|
-| **Flat / Editorial 流式阅读** | 资讯流、文章、邮件正文、指标主结论画布 | Light `#FFFFFF` / Dark `#000000` 主画布 + `0.5px` 内缩分隔线 | 多分组设置表单（缺组边界，切 `Inset-Grouped`） |
-| **Inset-Grouped 内嵌分组** | 设置页、账户偏好、结构化表单、按月历史索引 | Light `#F2F2F7` / Dark `#000000` 底 + `#FFFFFF` / `#1C1C1E` 无边框分组块 | 长篇阅读流（整页套卡制造碎片感） |
-| **Card / Collection 摘要网格** | 仪表盘延伸章节、相册、尺寸匹配的数据对照区 | `.secondary-band` 连续灰底 + 无边框实体圆角卡 | 高频扫视纯文本索引（逐行套卡放大视觉噪音） |
-| **Split View + Sidebar 多栏** | Regular 宽屏（`>=900px`）工作台、主从列表与详情页 | 左侧 `Sidebar` + 列表 + 详情区（或 `42rem` 可读单列） | 窄屏移动视图或单任务线性弹窗 |
+| **Flat / Editorial flowing reading** | News feeds, articles, email body, the canvas carrying a metric's headline conclusion | Light `#FFFFFF` / Dark `#000000` main canvas + `0.5px` inset separators | Multi-group settings forms (missing group boundaries; switch to `Inset-Grouped`) |
+| **Inset-Grouped embedded groups** | Settings pages, account preferences, structured forms, monthly history indexes | Light `#F2F2F7` / Dark `#000000` base + `#FFFFFF` / `#1C1C1E` borderless group blocks | Long-form reading flows (wrapping the whole page in cards creates a fragmented feel) |
+| **Card / Collection summary grid** | Dashboard extension sections, photo albums, size-matched data comparison areas | `.secondary-band` continuous grey background + borderless solid rounded cards | High-frequency scanning of plain-text indexes (wrapping every row in a card amplifies visual noise) |
+| **Split View + Sidebar multi-column** | Regular wide screens (`>=900px`) workbench, master list and detail pages | `Sidebar` on the left + list + detail area (or a `42rem` readable single column) | Narrow-screen mobile views or single-task linear modals |
 
 ---
 
-## 3. 连续次级章节与单/双列规则 `[CONTEXTUAL]`
+## 3. Continuous secondary sections and single/two-column rules `[CONTEXTUAL]`
 
-- **何时切换 `.secondary-band`**：
-  - 主阅读画布（纯白/纯黑）直接承载核心结论与主交互图表。**仅当核心内容之后存在足够丰富、具有共同主题的延伸分析章节时**，才切换为全宽连续次级背景 `.secondary-band`（浅色 `#F2F2F7` / 深色 `#121214`，内部放无边框卡片），并通过 `flex: 1 0 auto` 直达视口底端，消灭尾部背景断层空白。
-  - 若页面本就是原生索引列表、设置分组，或主内容后仅有少量补充说明，保持原始画布即可，**严禁机械切换灰底制造多余章节**。
-- **单列纵向 vs 桌面双列并排**：
-  - **等高横向对比模块** → `>= 640px` 双列并排（`.band-cards-grid` 配 `align-items: start`，移动端自动单列）；若共 3 张卡且首卡为总览性质，将首卡设为 `.band-card--wide`（全宽横跨），避免 2 列网格第 2 行出现右侧空洞。
-  - **不等高、偏重连续叙述或含宽幅走势图的延伸章节** → 全端强制单列纵向排布（`.band-cards-grid--stack`），避免矮卡片被拉高产生大块空白或宽图表被窄列压扁变形。
-
----
-
-## 4. 去 Web 化无边框卡片与同心几何 `[DEFAULT]`
-
-- **取消 CSS 边框与弥散阴影**：内容区实体卡片（`.band-card`）与分组容器（`.inset-group`）**默认不加 CSS `border` 和弥散 `box-shadow`**，仅靠画布与卡片的明度差分隔，内部条目使用 `0.5px` 细分隔线（`transform: scaleY(0.5)`），并仅在 `@media (prefers-contrast: more)` 下恢复 `1px` 辅助描边。
-- **单层边界克制** `[MUST]`：同一层级只建立一层分组边界，避免无额外分组意义的重复卡片边界；复杂数据的真实子分组可保留。
-- **分组列表外轮廓** `[DEFAULT]`：普通单项设置分组默认接近完整胶囊；多项分组采用饱满的大圆角连续矩形，组高随条目增加而延伸、半径按行高并封顶。计数以实际可见语义条目为准，动态增删/隐藏/换行/字体变化后重测。过高单项优先保证文字完整；普通内容卡片保持独立形体，不套用该规则。复用 `IOSShapes.bindListGroup / bindListGroups`，接线与边界见 [shapes.md](shapes.md#分组列表随条目自适应-default)。
-- **自适应形体与同心轮廓** `[DEFAULT]`：不要按组件名称照搬固定半径区间。形体按短边、比例、用途选择；连续曲率与同心内偏移的接线见 [shapes.md](shapes.md)。普通圆角内嵌可以用 `max(0,r-p)` 作近似；连续曲线需要共用轮廓法线偏移，不能仅减半径后宣称几何同心。
+- **When to switch `.secondary-band`**:
+  - The main reading canvas (pure white / pure black) directly carries the core conclusion and the primary interactive charts. **Only when the core content is followed by extension analysis sections that are rich enough and share a common theme** do you switch to the full-width continuous secondary background `.secondary-band` (light `#F2F2F7` / dark `#121214`, with borderless cards inside), and extend it through `flex: 1 0 auto` to the bottom of the viewport, eliminating the trailing background discontinuity and blank space.
+  - If the page is already a native index list, a settings group, or has only a small amount of supplementary text after the main content, keep the original canvas; **never mechanically switch to a grey background to manufacture extra sections**.
+- **Single-column vertical vs desktop two-column side by side**:
+  - **Equal-height horizontal comparison modules** → two columns at `>= 640px` (`.band-cards-grid` with `align-items: start`, automatically single column on mobile); if there are 3 cards in total and the first card is an overview, set the first card to `.band-card--wide` (full width across), avoiding a hole on the right of the 2nd row of the 2-column grid.
+  - **Extension sections that are unequal in height, lean toward continuous narrative, or contain wide trend charts** → force single-column vertical layout at every breakpoint (`.band-cards-grid--stack`), avoiding short cards being stretched taller and leaving large blank areas, or wide charts being squeezed out of shape by a narrow column.
 
 ---
 
-## 5. 信息架构分工与列表语义 `[DEFAULT]` + `[CONTEXTUAL]`
+## 4. Removing the web look: borderless cards and concentric geometry `[DEFAULT]`
 
-| 页面 / 模块角色 | 职责边界 | 表现原则 | 禁止复现的反模式 |
+- **Remove CSS borders and diffuse shadows**: solid cards in the content area (`.band-card`) and group containers (`.inset-group`) **take no CSS `border` and no diffuse `box-shadow` by default**; separation relies only on the lightness difference between canvas and card, internal entries use `0.5px` hairline separators (`transform: scaleY(0.5)`), and a `1px` auxiliary stroke returns only under `@media (prefers-contrast: more)`.
+- **Restrained single boundary layer** `[MUST]`: build only one grouping boundary at the same level, and avoid repeated card boundaries that carry no extra grouping meaning; genuine sub-groups of complex data may be kept.
+- **Grouped list outer outline** `[DEFAULT]`: an ordinary single-item settings group defaults to close to a full capsule; multi-item groups use a full large-radius continuous rectangle, with the group height extending as items are added and the radius set from row height with an upper bound. Count actual visible semantic items, and re-measure after dynamic insertion, removal, hiding, wrapping, or font changes. For an over-tall single item, prioritise complete text; ordinary content cards keep an independent shape and do not follow this rule. Reuse `IOSShapes.bindListGroup / bindListGroups`; wiring and edge cases are in [shapes.md](shapes.md#grouped-lists-adapt-to-their-entries-default).
+- **Adaptive shape and concentric outline** `[DEFAULT]`: do not copy fixed radius ranges from component names. Choose the shape by short edge, ratio, and purpose; for wiring of continuous curvature and concentric inset see [shapes.md](shapes.md). Ordinary rounded nesting can approximate with `max(0,r-p)`; a continuous curve needs a shared outline normal offset, and you cannot merely subtract the radius and then claim the geometry is concentric.
+
+---
+
+## 5. Information-architecture division of labour and list semantics `[DEFAULT]` + `[CONTEXTUAL]`
+
+| Page / module role | Responsibility boundary | Presentation principle | Anti-patterns not to reproduce |
 |---|---|---|---|
-| **概览页（Overview）** | 回答“当前总体状态”，建立唯一主焦点后再下钻 | 主画布直出核心结论与 2–3 项极简摘要 | 把首页铺成均质化多卡片 SaaS 仪表盘 |
-| **原始/历史索引列表（Index）** | 高频按时间/分类快速扫读并下钻（如按日期索引） | **文字已足够辨识时省略重复图标与角标**；轻量索引可采用单行 `48px` 展示「类型/主名称 + 核心数值 + 日期 + `>`」 | 给每行配 `40×40` 彩虹圆底图标 + 地点/时长/热量/星标全塞进一行（像微缩详情卡） |
-| **详情页 / 详情面板（Detail）** | 完整承接单条记录的全部富信息与操作 | 承接图标徽章、地理路线、区间图表、备注编辑与撤销式删除 | 把本该属于详情页的字段强塞回索引列表 |
+| **Overview page (Overview)** | Answers "what is the overall state right now"; establish a single main focus before drilling down | The main canvas states the core conclusion directly plus 2–3 minimal summaries | Spreading the home page into a homogenised multi-card SaaS dashboard |
+| **Raw/history index list (Index)** | High-frequency scanning by time or category with drill-down (for example, an index by date) | **Omit repeated icons and badges when text is already enough to identify the item**; a lightweight index may use a single `48px` row showing "type / primary name + core value + date + `>`" | Giving every row a `40×40` rainbow circular icon plus location / duration / calories / star rating all crammed into one row (like a miniature detail card) |
+| **Detail page / detail panel (Detail)** | Fully carries all rich information and actions for a single record | Carries icon badges, geographic routes, interval charts, note editing, and undo-style deletion | Cramming fields that belong on the detail page back into the index list |
 
-- **常规富列表 vs 极简索引列表选择** `[CONTEXTUAL]`：当列表承担邮件/消息/曲目选择等需多维预览的任务时，直接外显核心扫视元数据（发送时间、未读点、时长、金额，数字加 `tabular-nums`，避免过多并列信息锚点），不隐藏进 `···`；当列表承担纯历史记录扫读索引时，优先采用无图标极简索引行（`.ios-index-row`）。
-- **尾端配件职责与 DOM 合规** `[MUST]`：`>` 下钻、`(i)` 查看元信息、`✓` 选择确认、`Switch` 列表布尔开关、`···` 收纳低频操作。带右侧 A–Z 字母索引时禁止再放 `>` 或按钮；禁止 `<button>` 嵌套 `<button>`。带左侧 40px 图标的行分隔线左缩进对齐文字起点（`left: 68px`）。
+- **Choosing between a conventional rich list and a minimal index list** `[CONTEXTUAL]`: when the list serves a task that needs multi-dimensional preview, such as choosing mail, messages, or tracks, surface the core scanning metadata directly (sent time, unread dot, duration, amount; set numbers with `tabular-nums`; avoid too many parallel information anchors) rather than hiding it behind `···`; when the list serves as a pure history scanning index, prefer icon-less minimal index rows (`.ios-index-row`).
+- **Trailing accessory responsibilities and DOM compliance** `[MUST]`: `>` for drill-down, `(i)` for viewing metadata, `✓` for selection confirmation, `Switch` for a boolean list toggle, `···` for low-frequency actions. When a right-hand A–Z letter index is present, do not add `>` or buttons; do not nest `<button>` inside `<button>`. For a row with a 40px icon on the left, inset the separator from the left to align with the text start (`left: 68px`).
 
-- **参考来源**：[HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout) · [HIG Lists and tables](https://developer.apple.com/design/human-interface-guidelines/lists-and-tables) · [WWDC25/356](https://developer.apple.com/videos/play/wwdc2025/356/)
+- **Reference sources**: [HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout) · [HIG Lists and tables](https://developer.apple.com/design/human-interface-guidelines/lists-and-tables) · [WWDC25/356](https://developer.apple.com/videos/play/wwdc2025/356/)
 
 
-### 设置行尾部对齐修复
+### Settings-row trailing alignment fix
 
-开关、值与 chevron 有独立的尾部区域，左侧文字只分配剩余宽度并允许增高换行。复用 `.ios-row__content` 与 `.ios-row__trailing`；同组尾部沿相同内容尾边对齐，长文本不能把尾部推出可用宽度。多 accessory 的结构、兼容选择器与示例见 [controls.md](controls.md#设置行的稳定尾部区域)。实测含不同名称长度、200% 字体和不同尺寸，不能仅看单条短文本。
+Switches, values, and chevrons have an independent trailing area; the left-hand text takes only the remaining width and may grow taller and wrap. Reuse `.ios-row__content` and `.ios-row__trailing`; within one group, trailing elements align along the same content trailing edge, and long text must not push the trailing area beyond the available width. For structures with multiple accessories, compatibility selectors, and examples see [controls.md](controls.md#stable-trailing-area-in-settings-rows). Measure with different name lengths, 200% text, and different sizes; do not check only a single short string.

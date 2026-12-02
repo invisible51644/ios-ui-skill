@@ -31,7 +31,7 @@ required = ['SKILL.md','CHANGELOG.md','UPGRADE.md','VALIDATION.md','LICENSE',
 for name in required: require((root/name).is_file(), 'Missing '+name)
 skill=(root/'SKILL.md').read_text()
 require(skill.startswith('---\nname: ios-ui\n'), 'Invalid skill name/frontmatter')
-require('version: "3.2.0-candidate"' in skill, 'Wrong version')
+require(re.search(r'^  version: "\d+\.\d+\.\d+(?:-candidate)?"', skill, re.M), 'Wrong version')
 for p in root.rglob('*'):
     if not p.is_file(): continue
     rel=p.relative_to(root)

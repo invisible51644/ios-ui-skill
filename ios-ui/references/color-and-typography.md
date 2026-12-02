@@ -1,42 +1,42 @@
-# 色彩层级、字重与本地化
+# Colour hierarchy, font weight, and localisation
 
-制定色彩 Tokens、状态主次、文字或单位格式时读。具体取值仍由已有产品设计系统决定。
+Read when defining colour Tokens, status hierarchy, or text and unit formatting. The concrete values are still decided by the existing product design system.
 
-## 局部竞争，而非全局计数
+## Local competition, not a global count
 
-`[DEFAULT]` 先识别用户会一同扫视的区域，例如同一卡片、同组列表、标题与紧邻图表。问“此刻哪个信号改变用户行动？”：
+`[DEFAULT]` First identify the areas the user will scan together, for example the same card, the same list group, or a heading and the chart immediately next to it. Ask "which signal changes the user's action right now?":
 
-| 信息角色 | 默认表达 | 何时用颜色 |
+| Information role | Default expression | When to use colour |
 |---|---|---|
-| 例行成功、已完成、正常值 | 文本、位置、勾形或中性字重 | 用户刚触发操作，需要短时确认；真实业务编码需要 |
-| 警告与待处理 | 明确原因与下一步，优先局部强调 | 确实影响任务或存在风险；无风险“空间还剩22GB”不自动黄灯 |
-| 危险、不可逆操作 | 明确动词与风险语义 | 红色可持续保留，但不把整张卡、数值、图标和背景全涂红 |
-| 普通选中 | 中性共享底托、字重、形态 | 品牌或业务需要时可覆盖；检查是否与主行动抢权重 |
-| 导航位置与轻量动作 | 选中图标/标签或文本链接 | 默认使用独立可读交互色，避免扩散到无关边框 |
-| 主行动 | 明确动词，局部最高权重 | 同一扫视区域有真实主次时才用实心强调；数量随任务，不按全局配额 |
-| 多类别数据、健康、标签 | 稳定系列映射、图例与数值 | 颜色确实缩短理解路径时保留，可多色，不受状态中性化影响 |
-| 品牌识别 | 仅在有识别价值的位置 | 独立品牌 token，不因 token 存在就添加字标 |
+| Routine success, completed, normal value | Text, position, a checkmark, or neutral font weight | The user has just triggered the action and needs brief confirmation; a real business encoding requires it |
+| Warnings and pending items | State the cause and the next step clearly, preferring local emphasis | It genuinely affects the task or carries risk; a risk-free "22GB of space left" does not automatically turn amber |
+| Danger, irreversible actions | An explicit verb and risk semantics | Red may stay permanently, but do not paint the whole card, value, icon, and background red |
+| Ordinary selection | Neutral shared backing, font weight, shape | May be overridden when brand or business needs it; check whether it competes for weight with the primary action |
+| Navigation position and lightweight actions | The selected icon/label or a text link | Default to an independent, readable interactive colour; avoid spreading it to unrelated borders |
+| Primary action | An explicit verb, the highest local weight | Use a solid emphasis only when a real hierarchy exists within the same scanning area; the number follows the task, not a global quota |
+| Multi-category data, Health, labels | Stable series mapping, legend, and values | Keep colour when it genuinely shortens the path to understanding; multiple colours are allowed and are not subject to status neutralisation |
+| Brand identity | Only where it has recognition value | An independent brand token; do not add a wordmark merely because the token exists |
 
-`[MUST]` 不只靠颜色传递错误、警告、涨跌或系列区别。配合文字、符号、线型或位置；尊重地区涨跌惯例。语义色可被中性化，语义内容不能被删除。
+`[MUST]` Do not convey errors, warnings, rises and falls, or series differences by colour alone. Pair colour with text, symbols, line style, or position; respect regional conventions for rises and falls. Semantic colour may be neutralised; semantic content must not be deleted.
 
-可复用 `.ios-status` 默认中性；`data-priority="attention|critical|confirmation"` 显式决定局部强调。普通状态不自动映射红黄绿，也不对所有后代或图表实施去色。对照 [color.html](../tests/color.html)。
+The reusable `.ios-status` is neutral by default; `data-priority="attention|critical|confirmation"` explicitly decides local emphasis. Ordinary status does not automatically map to red, amber, or green, and colour is not stripped from all descendants or charts. Compare against [color.html](../tests/color.html).
 
-## Tokens 与表面
+## Tokens and surfaces
 
-沿用 `ios-ui-kit.css` 的六个独立角色：普通选中 `--seg-thumb/--cal-thumb-bg/--row-selected`、定位/图形 `--sys-*`、可读链接 `--link-fg`、主行动 `--btn-primary-*`、状态 `--status-*-*`、品牌 `--brand-*`。图形色和小字前景分开，不能因名称“系统蓝”就假定在当前背景达标。
+Continue with the six independent roles in `ios-ui-kit.css`: ordinary selection `--seg-thumb/--cal-thumb-bg/--row-selected`, positioning/graphics `--sys-*`, readable links `--link-fg`, primary action `--btn-primary-*`, status `--status-*-*`, brand `--brand-*`. Keep graphic colour separate from the small-text foreground; do not assume a colour meets the bar on the current background just because it is named "system blue".
 
-`[DEFAULT]` 随附调色板保留 v3.1 数值（如 Blue light `#0088FF` / dark `#0091FF`，链接 `#0066CC` / `#4DA6FF`）；它们是包内参考值，不能当作永不变化的苹果规格。Dark Base 纯黑阅读画布、Elevated 浮层使用更亮实体层级，避免浮层与底层混在一起。自定义品牌、摄影背景、增强对比度均需实测。
+`[DEFAULT]` The bundled palette keeps the v3.1 values (such as Blue light `#0088FF` / dark `#0091FF`, link `#0066CC` / `#4DA6FF`); they are reference values inside the package and must not be treated as an Apple specification that never changes. The Dark Base pure-black reading canvas and Elevated overlays use a brighter solid level, so overlays do not blend into the layer beneath. Custom brands, photographic backgrounds, and Increase Contrast all require real measurement.
 
-`[MUST]` 正文4.5:1，大字/必要图形3:1。玻璃上基于合成背景核验，而非只算 token 与纯白对比。更细的局部补偿见 [glass-readability.md](glass-readability.md)。
+`[MUST]` Body text 4.5:1, large text / necessary graphics 3:1. On glass, verify against the composited background, not just by computing token contrast against pure white. For finer local compensation see [glass-readability.md](glass-readability.md).
 
-## 字重、空间与单位
+## Font weight, spacing, and units
 
-`[DEFAULT]` 系统字体栈与语义阶梯沿用：Large Title `2.125rem/700`，Title `1.75/1.375/1.25rem`，Body `1.0625rem/400`，Headline同字号600，辅助文字 `.8125rem` 起点。中文正文行高1.5–1.65，避免给中文小字负字距或过细字重。它们是起点，密集数据或品牌排版可按情境调整。
+`[DEFAULT]` The system font stack and semantic scale continue: Large Title `2.125rem/700`, Title `1.75/1.375/1.25rem`, Body `1.0625rem/400`, Headline at the same size with 600, secondary text starting at `.8125rem`. Chinese body text uses a line height of 1.5–1.65; avoid negative letter spacing or an over-thin font weight for small Chinese text. These are starting points; dense data or brand typography may adjust them to context.
 
-- 优先用400/500/600区分正文、选中与标题；不要每个数字、单位、标题都700。数值与单位相关联，但单位通常较轻、较小；辅助小字仍需对比度。
-- 对齐同一行的文字基线，而不是使单位与数字的顶边齐平。变动数据用 tabular-nums；静态大标题不必全部等宽。
-- 用 `Intl.NumberFormat(locale,{style:'unit',unit:'kilometer',unitDisplay:'short'})`、`Intl.DateTimeFormat(locale,...)`；百分比 style:'percent' 的输入是0–1。温度、能量、距离和小数位由用户地区与测量精度决定，不在数据字符串里写死英文单位。测量单位转换需业务层完成，Intl只格式化。
-- 图表轴保留单位与时间口径；刻度数量随宽度，避免重复单位与过密标签。数值精度与数据精度一致，缺测与零分开。连续折线可以非零域，但标范围；比较量级的柱图从零开始。
-- 200% 文字放大时允许换行/增高；不用固定44px行高裁切多语言名称。图标热区与文本增长一起检查。
+- Prefer 400/500/600 to distinguish body text, selection, and headings; do not set every number, unit, and heading to 700. Values and units are related, but units are usually lighter and smaller; small secondary text still needs contrast.
+- Align text in the same row on the baseline, rather than making the top edges of the unit and the number flush. Use tabular-nums for changing data; static large headings do not all need to be monospaced.
+- Use `Intl.NumberFormat(locale,{style:'unit',unit:'kilometer',unitDisplay:'short'})`, `Intl.DateTimeFormat(locale,...)`; the input for percentage style:'percent' is 0–1. Temperature, energy, distance, and decimal places are decided by the user's region and measurement precision; do not hard-code English units into data strings. Measurement-unit conversion must be done by the business layer; Intl only formats.
+- Chart axes keep their units and time basis; the number of ticks follows the width, avoiding repeated units and overly dense labels. Numeric precision matches data precision; missing measurements and zero are kept separate. A continuous line may use a non-zero domain but must mark its range; bar charts comparing magnitude start at zero.
+- At 200% text scaling, allow wrapping and extra height; do not clip multilingual names with a fixed 44px row height. Check icon hit areas together with text growth.
 
-来源：[Apple Color](https://developer.apple.com/design/human-interface-guidelines/color)、[Typography](https://developer.apple.com/design/human-interface-guidelines/typography)、[WCAG Contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)。
+Sources: [Apple Color](https://developer.apple.com/design/human-interface-guidelines/color), [Typography](https://developer.apple.com/design/human-interface-guidelines/typography), [WCAG Contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).

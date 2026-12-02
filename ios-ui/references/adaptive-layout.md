@@ -1,35 +1,35 @@
-# 跨设备适配、尺寸类与安全区（Adaptive Layout）
+# Cross-Device Adaptation, Size Classes, and Safe Areas (Adaptive Layout)
 
-- **加载条件**：设计多端响应式断点、宽屏分栏（Split View / Sidebar）、键鼠悬停兼容、四边 Safe Area 避让或底部悬浮栏动态让位时读取。
-- **跳过条件**：仅调整单一卡片内部细节或静态色彩对比时跳过。
-
----
-
-## 1. 按尺寸类（Size Classes）重构宽屏布局 `[MUST]` + `[CONTEXTUAL]`
-
-**停止把所有桌面端 Web App 强塞进手机窄条居中（禁止 `1440px` 大屏中间孤零零一条窄列表）** `[MUST]`。依据可用视口宽度与内容形态分流 `[CONTEXTUAL]`：
-
-- **纯阅读 / 单列长文流**：使用 `.readable-column`（`max-width: var(--readable-max, 42rem)` ≈ `672px`）限制最佳可读行宽。
-- **多区 / 主从工作台（`>=900px`）**：`.app-shell` 展开左侧粘性 `248px` `.app-sidebar`，隐去移动悬浮顶栏/底栏，内容区按内容结构采用双列对比或单列纵排（详见 [composition-and-lists.md](composition-and-lists.md)）。
-- **主从列表与详情 Split View（`>=1120px`）**：列表与右侧详情 Inspector 同屏并排，**仅在此类宽屏左右分栏时**为当前激活的列表行保留 `.is-selected` 选中背景；**移动端窄屏单列索引列表严禁长期高亮第一行** `[MUST]`（因为用户点开的是跳转/弹窗，常驻灰底会误导“当前已打开”）。
+- **Load when**: designing multi-device responsive breakpoints, wide-screen split columns (Split View / Sidebar), keyboard and mouse hover compatibility, four-edge Safe Area avoidance, or dynamic yielding by a bottom floating bar.
+- **Skip when**: only adjusting details inside a single card or a static colour contrast.
 
 ---
 
-## 2. 触控优先与键鼠精细指针双模适配 `[MUST]` + `[DEFAULT]`
+## 1. Rebuild the Wide-Screen Layout by Size Classes `[MUST]` + `[CONTEXTUAL]`
 
-- **触控基准** `[MUST]`：移动端与平板交互热区 **≥`44×44px`**；**严禁依赖鼠标 `hover` 才显露关键功能或操作按钮**。
-- **精细指针隔离与键盘可达性** `[DEFAULT]`：
-  - 使用 `@media (hover: hover) and (pointer: fine)` 包裹 `:hover` 行高亮，防止触控点击后黏滞 hover 态；
-  - 完整保留键盘 `Tab` 顺序、`2px` `:focus-visible` 焦点环、`Escape` 关闭浮层及图表/分段方向键控制；桌面高密度工具微件可适当收紧至 `28–36px`。
+**Stop forcing every desktop web app into a narrow phone strip centred in the page (never a lonely narrow list in the middle of a `1440px` screen)** `[MUST]`. Route by available viewport width and content form `[CONTEXTUAL]`:
+
+- **Pure reading / single-column long-form flow**: use `.readable-column` (`max-width: var(--readable-max, 42rem)` ≈ `672px`) to limit the line width for optimal readability.
+- **Multi-zone / master-detail workspace (`>=900px`)**: `.app-shell` expands the left sticky `248px` `.app-sidebar` and hides the mobile floating top bar/bottom bar; the content area uses two-column comparison or single-column vertical stacking according to the content structure (see [composition-and-lists.md](composition-and-lists.md) in detail).
+- **Master-detail list and detail Split View (`>=1120px`)**: the list and the right-hand detail Inspector sit side by side on the same screen; **only in this kind of wide-screen left/right split** keep the `.is-selected` selection background on the currently active list row; **a mobile narrow-screen single-column index list must never persistently highlight the first row** `[MUST]` (because what the user taps opens is a navigation or a modal, and a permanent grey background misleadingly implies "currently open").
 
 ---
 
-## 3. 四边 Safe Area、横屏刘海与动态底部避让 `[MUST]`
+## 2. Touch-First and Fine-Pointer Dual-Mode Adaptation `[MUST]` + `[DEFAULT]`
 
-- **viewport 与防横向溢出**：HTML 声明 `viewport-fit=cover`；主容器使用 `100dvh` 兼容动态地址栏，使用 **`overflow-x: clip`**（禁止 `overflow-x: hidden`，否则破坏 `position: sticky` Sidebar 与吸顶交互）。
-- **四边安全区（尤其手机横屏 `844×390`）**：刘海/灵动岛在横屏时位于左右两侧，所有页面左右边距必须取 `max(var(--page-pad), env(safe-area-inset-left))` 与 `right`，切勿只处理底部 Home Bar。
-- **动态底部悬浮避让（取代固定写死像素）**：使用 `IOSUIKit.initChromeObservers` 内的 `ResizeObserver` 实时测量 `.js-bottom-floating` 占高并写入 `--floating-bottom-h`，主内容与 `.secondary-band` 底部留白取 `calc(var(--floating-bottom-h, 82px) + 38px)`，确保最后一条内容在 200% 字号放大下仍完整滚出底栏上方且保留 ≥`24px` 余量。
-- **折叠与双屏渐进增强** `[CONTEXTUAL]`：外屏宽高比偏短宽时将主导航迁至侧边；支持 `@media (horizontal-viewport-segments: 2)` 时使用 `env(viewport-segment-*)` 避开中轴折痕。
+- **Touch baseline** `[MUST]`: interaction hit areas on mobile and tablet are **≥`44×44px`**; **never rely on mouse `hover` to reveal key functions or action buttons**.
+- **Fine-pointer isolation and keyboard reachability** `[DEFAULT]`:
+  - use `@media (hover: hover) and (pointer: fine)` to wrap `:hover` row highlighting, preventing a sticky hover state after a touch tap;
+  - fully preserve the keyboard `Tab` order, the `2px` `:focus-visible` focus ring, `Escape` to close overlays, and arrow-key control for charts/segments; dense desktop tool widgets may be tightened appropriately to `28–36px`.
 
-- **验收方法**：实测 `320 / 375 / 393 / 430 / 768 / 1024 / 1440` 宽度及 `844×390` 横屏渲染，`document.documentElement.scrollWidth <= window.innerWidth` 全通过；滚动至页面最底端核对末行距悬浮底栏 ≥`24px` 余量，并核对移动端单列列表无常驻选中高亮。
-- **参考来源**：[HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout#Size-classes) · [HIG Split views](https://developer.apple.com/design/human-interface-guidelines/split-views) · [HIG Pointing devices](https://developer.apple.com/design/human-interface-guidelines/pointing-devices) · [WWDC25/356](https://developer.apple.com/videos/play/wwdc2025/356/)
+---
+
+## 3. Four-Edge Safe Area, Landscape Notch, and Dynamic Bottom Avoidance `[MUST]`
+
+- **viewport and horizontal overflow prevention**: the HTML declares `viewport-fit=cover`; the main container uses `100dvh` to accommodate the dynamic address bar, and uses **`overflow-x: clip`** (never `overflow-x: hidden`, which breaks the `position: sticky` Sidebar and sticky-header interactions).
+- **Four-edge safe area (especially phone landscape `844×390`)**: in landscape the notch/Dynamic Island sits on the left and right sides, so all page left and right padding must take `max(var(--page-pad), env(safe-area-inset-left))` and `right`; never handle only the bottom Home Bar.
+- **Dynamic bottom floating avoidance (replacing hard-coded fixed pixels)**: use the `ResizeObserver` inside `IOSUIKit.initChromeObservers` to measure the occupied height of `.js-bottom-floating` in real time and write it to `--floating-bottom-h`; the bottom whitespace of the main content and `.secondary-band` takes `calc(var(--floating-bottom-h, 82px) + 38px)`, ensuring the last item of content still scrolls fully above the bottom bar at 200% text size with ≥`24px` clearance retained.
+- **Foldable and dual-screen progressive enhancement** `[CONTEXTUAL]`: when the outer screen's aspect ratio is short and wide, move the primary navigation to the side; when `@media (horizontal-viewport-segments: 2)` is supported, use `env(viewport-segment-*)` to avoid the centre-axis crease.
+
+- **Verification method**: measure actual rendering at `320 / 375 / 393 / 430 / 768 / 1024 / 1440` widths and in `844×390` landscape, with `document.documentElement.scrollWidth <= window.innerWidth` passing across the board; scroll to the very bottom of the page and check that the last row keeps ≥`24px` clearance from the floating bottom bar, and check that the mobile single-column list has no persistent selection highlight.
+- **Reference sources**: [HIG Layout](https://developer.apple.com/design/human-interface-guidelines/layout#Size-classes) · [HIG Split views](https://developer.apple.com/design/human-interface-guidelines/split-views) · [HIG Pointing devices](https://developer.apple.com/design/human-interface-guidelines/pointing-devices) · [WWDC25/356](https://developer.apple.com/videos/play/wwdc2025/356/)

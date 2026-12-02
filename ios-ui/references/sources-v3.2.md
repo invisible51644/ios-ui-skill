@@ -1,14 +1,14 @@
-# v3.2 研究依据与实现判断
+# v3.2 research basis and implementation judgements
 
-检索日期：2026-12-02。以下区分官方行为、Web 平台能力和本包自己的近似；不引用未验证的视频编号来证明视觉一致性。
+Search date: 2026-12-02. The following distinguishes official behaviour, Web platform capabilities, and this package's own approximations; unverified video numbers are not cited to prove visual consistency.
 
-| 来源 | 能证明什么 | 不能据此声称什么 |
+| Source | What it establishes | What cannot be claimed from it |
 |---|---|---|
-| [CALayerCornerCurve.continuous](https://developer.apple.com/documentation/quartzcore/calayercornercurve/continuous)（读取官方 DocC JSON 确认） | 苹果公开提供 continuous 与 circular 两种曲率类型 | 官方未在该接口公开可直接复制的数学轮廓，不能声称 n=2.5 是苹果原始公式 |
-| [tabBarMinimizeBehavior](https://developer.apple.com/documentation/swiftui/view/tabbarminimizebehavior(_:))（读取官方 DocC JSON，含 onScrollDown 示例） | TabView 可选择滚动最小化行为 | 不能据此要求每个导航自动收缩，也不能证明本包的弹簧参数等于原生 |
-| [Build a UIKit app with the new design, WWDC25/284](https://developer.apple.com/videos/play/wwdc2025/284/)（官方页面） | 新设计涉及导航、工具栏、搜索、控件与 Liquid Glass | 页面摘要本身不证明逐帧动画时序或 Web shader 参数 |
-| [CSS Borders 4 corner-shape](https://drafts.csswg.org/css-borders-4/#corner-shape)（CSSWG 草案） | Web 原生角部形体与半径属于不同维度，角部影响边界装饰 | 草案能力不等于所有浏览器已支持；CSS角部不会自动同步自定义WebGL几何 |
+| [CALayerCornerCurve.continuous](https://developer.apple.com/documentation/quartzcore/calayercornercurve/continuous) (confirmed by reading the official DocC JSON) | Apple publicly offers two corner curve types, continuous and circular | Apple does not publish a directly copyable mathematical profile in that interface, so n=2.5 cannot be claimed as Apple's original formula |
+| [tabBarMinimizeBehavior](https://developer.apple.com/documentation/swiftui/view/tabbarminimizebehavior(_:)) (official DocC JSON read, including the onScrollDown example) | TabView can opt into a scroll-minimise behaviour | It cannot be used to require every navigation to auto-collapse, and it does not prove that this package's spring parameters equal the native ones |
+| [Build a UIKit app with the new design, WWDC25/284](https://developer.apple.com/videos/play/wwdc2025/284/) (official page) | The new design covers navigation, toolbars, search, controls, and Liquid Glass | The page abstract alone does not prove frame-by-frame animation timing or Web shader parameters |
+| [CSS Borders 4 corner-shape](https://drafts.csswg.org/css-borders-4/#corner-shape) (CSSWG draft) | On the Web, native corner shape and radius are separate dimensions, and corner shape affects border decoration | A draft capability does not mean all browsers already support it; CSS corner shape does not automatically synchronise custom WebGL geometry |
 
-实现选择：采用局部超椭圆近似连续角部，按用途计算半径；用共享 path/field 同步裁切和光学；真同心使用法线内偏移。它们是本包的工程决策。高光策略由原 SVG/Shader 的固定峰值与覆盖范围问题推导；局部可读性检测从已合成光学像素估计对比度；均需要实际渲染验证。
+Implementation choices: approximate continuous corners with a local superellipse and compute the radius per use; synchronise clipping and optics through a shared path/field; use normal-direction inset offsets for true concentricity. These are this package's engineering decisions. The highlight strategy is derived from the fixed-peak and coverage problems of the original SVG/Shader; the local readability check estimates contrast from already-composited optical pixels; both require verification in actual rendering.
 
-v3.1 保留的其他 HIG 链接是进一步阅读入口，不表示本次逐页重新审核其所有断言。包内颜色与尺寸以可复用默认值描述，未来规范更新不改变已有产品的设计授权。
+The other HIG links retained from v3.1 are entry points for further reading and do not mean that every assertion on those pages was re-reviewed page by page this time. Colours and dimensions in the package are described as reusable defaults; future specification updates do not change the design authorisation of existing products.
