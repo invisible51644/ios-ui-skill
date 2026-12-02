@@ -1,0 +1,260 @@
+{
+  "checks": [
+    {
+      "name": "light tap commits on release with on-track color",
+      "pass": true,
+      "detail": {
+        "time": 578.2999999821186,
+        "value": true,
+        "track": "rgb(52, 199, 89)"
+      }
+    },
+    {
+      "name": "light complete tap is 180–240ms (one-frame tolerance)",
+      "pass": true,
+      "detail": 240.30000001788142
+    },
+    {
+      "name": "light compact optical accent, no sequential full expansion",
+      "pass": true,
+      "detail": 0.5527762589454136
+    },
+    {
+      "name": "light tap travels monotonically without excess bounce",
+      "pass": true,
+      "detail": [
+        0,
+        1.720867068830234,
+        5.68348754710303,
+        9.191237629080877,
+        11.790528036127018,
+        14.166518448801488,
+        15.854328311249775,
+        17.253690130899805,
+        18.348576424666277,
+        19.066880000632025,
+        19.519068604839042,
+        19.81954937662007,
+        19.948777421203236,
+        19.996331470714466,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "name": "light six interrupted toggles commit immediately exactly six times",
+      "pass": true,
+      "detail": [
+        {
+          "time": 1008.1999999880791,
+          "value": true,
+          "track": "rgb(52, 199, 89)"
+        },
+        {
+          "time": 1092,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.24)"
+        },
+        {
+          "time": 1174.9000000059605,
+          "value": true,
+          "track": "rgb(52, 199, 89)"
+        },
+        {
+          "time": 1259.5,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.24)"
+        },
+        {
+          "time": 1341.7999999821186,
+          "value": true,
+          "track": "rgb(52, 199, 89)"
+        },
+        {
+          "time": 1424.699999988079,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.24)"
+        }
+      ]
+    },
+    {
+      "name": "light hold false retains full geometry",
+      "pass": true,
+      "detail": {
+        "phase": "pressed",
+        "x": 0,
+        "velocity": 0,
+        "morph": 0.9999972547643413,
+        "value": false,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    },
+    {
+      "name": "light hold true retains full geometry",
+      "pass": true,
+      "detail": {
+        "phase": "pressed",
+        "x": 20,
+        "velocity": 0,
+        "morph": 1,
+        "value": true,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    },
+    {
+      "name": "light slow drag still follows 1:1",
+      "pass": true
+    },
+    {
+      "name": "light rebound remains bounded",
+      "pass": true
+    },
+    {
+      "name": "dark tap commits on release with on-track color",
+      "pass": false,
+      "detail": {
+        "time": 456.30000001192093,
+        "value": true,
+        "track": "rgb(48, 209, 88)"
+      }
+    },
+    {
+      "name": "dark complete tap is 180–240ms (one-frame tolerance)",
+      "pass": true,
+      "detail": 243.59999998807905
+    },
+    {
+      "name": "dark compact optical accent, no sequential full expansion",
+      "pass": true,
+      "detail": 0.5537999357652647
+    },
+    {
+      "name": "dark tap travels monotonically without excess bounce",
+      "pass": true,
+      "detail": [
+        0,
+        2.654836226921362,
+        6.580670967950213,
+        9.794869435475892,
+        12.421362343250951,
+        14.564912424186502,
+        16.26058318504323,
+        17.56086293911938,
+        18.51823999971325,
+        19.181969361189445,
+        19.612274472084042,
+        19.850663035249696,
+        19.967366681044336,
+        19.998064799019865,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "name": "dark six interrupted toggles commit immediately exactly six times",
+      "pass": true,
+      "detail": [
+        {
+          "time": 855.8000000119209,
+          "value": true,
+          "track": "rgb(48, 209, 88)"
+        },
+        {
+          "time": 942,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.34)"
+        },
+        {
+          "time": 1021.0999999940395,
+          "value": true,
+          "track": "rgb(48, 209, 88)"
+        },
+        {
+          "time": 1106,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.34)"
+        },
+        {
+          "time": 1192.699999988079,
+          "value": true,
+          "track": "rgb(48, 209, 88)"
+        },
+        {
+          "time": 1276.199999988079,
+          "value": false,
+          "track": "rgba(120, 120, 128, 0.34)"
+        }
+      ]
+    },
+    {
+      "name": "dark hold false retains full geometry",
+      "pass": true,
+      "detail": {
+        "phase": "pressed",
+        "x": 0,
+        "velocity": 0,
+        "morph": 0.9999921472878741,
+        "value": false,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    },
+    {
+      "name": "dark hold true retains full geometry",
+      "pass": true,
+      "detail": {
+        "phase": "pressed",
+        "x": 20,
+        "velocity": 0,
+        "morph": 1,
+        "value": true,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    },
+    {
+      "name": "dark slow drag still follows 1:1",
+      "pass": true
+    },
+    {
+      "name": "dark rebound remains bounded",
+      "pass": true
+    }
+  ],
+  "passed": 17,
+  "failed": 1
+}

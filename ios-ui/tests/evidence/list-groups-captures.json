@@ -1,0 +1,300 @@
+[
+  {
+    "file": "list-groups-light-mobile.png",
+    "viewport": [
+      393,
+      852
+    ],
+    "theme": "light",
+    "groups": [
+      {
+        "id": "single-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      },
+      {
+        "id": "double-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "triple-group",
+        "width": 353,
+        "height": 156,
+        "count": 3,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "six-group",
+        "width": 353,
+        "height": 312,
+        "count": 6,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "dynamic-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "file": "list-groups-dynamic-light-mobile.png",
+    "viewport": [
+      393,
+      852
+    ],
+    "groups": [
+      {
+        "id": "single-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      },
+      {
+        "id": "double-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "triple-group",
+        "width": 353,
+        "height": 156,
+        "count": 3,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "six-group",
+        "width": 353,
+        "height": 312,
+        "count": 6,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "dynamic-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      }
+    ]
+  },
+  {
+    "file": "list-groups-dark-mobile.png",
+    "viewport": [
+      393,
+      852
+    ],
+    "theme": "dark",
+    "groups": [
+      {
+        "id": "single-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      },
+      {
+        "id": "double-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "triple-group",
+        "width": 353,
+        "height": 156,
+        "count": 3,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "six-group",
+        "width": 353,
+        "height": 312,
+        "count": 6,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "dynamic-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      }
+    ]
+  },
+  {
+    "file": "list-groups-dynamic-dark-mobile.png",
+    "viewport": [
+      393,
+      852
+    ],
+    "groups": [
+      {
+        "id": "single-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      },
+      {
+        "id": "double-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "triple-group",
+        "width": 353,
+        "height": 156,
+        "count": 3,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "six-group",
+        "width": 353,
+        "height": 312,
+        "count": 6,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      },
+      {
+        "id": "dynamic-group",
+        "width": 353,
+        "height": 104,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 26,
+        "power": 2.5
+      }
+    ]
+  },
+  {
+    "file": "list-groups-wrapped-200pct-dark-mobile.png",
+    "viewport": [
+      393,
+      852
+    ],
+    "font": "32px",
+    "groups": [
+      {
+        "id": "single-group",
+        "width": 353,
+        "height": 73,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 36.5,
+        "power": 2
+      },
+      {
+        "id": "double-group",
+        "width": 353,
+        "height": 147,
+        "count": 2,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 32,
+        "power": 2.5
+      },
+      {
+        "id": "triple-group",
+        "width": 353,
+        "height": 220,
+        "count": 3,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 32,
+        "power": 2.5
+      },
+      {
+        "id": "six-group",
+        "width": 353,
+        "height": 440,
+        "count": 6,
+        "state": "multiple",
+        "kind": "continuous",
+        "radius": 32,
+        "power": 2.5
+      },
+      {
+        "id": "dynamic-group",
+        "width": 353,
+        "height": 665,
+        "count": 1,
+        "state": "single-tall",
+        "kind": "continuous",
+        "radius": 32,
+        "power": 2.5
+      }
+    ]
+  }
+]

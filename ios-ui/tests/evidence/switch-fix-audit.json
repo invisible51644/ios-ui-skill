@@ -1,0 +1,23 @@
+{
+  "revision": "switch-local-optics.1",
+  "sourceAssets": {
+    "references/liquid-glass.js": "7d039c41001b1a44d393c3f1780c79104a0e1e57e561a1eb92342907f0286a1f",
+    "references/assets/ios-liquid-switch.js": "8bd0922c61bb15ecb2a8137e48b544895349b7129078ef4e27b484f8fb07cdea",
+    "references/assets/ios-ui-kit.css": "9754c3e12b8bb30ed19bc6d9ce241a3c6e969d786efa588fa6fc3f27cf8fd5c7"
+  },
+  "originalAssertionFilesUnchanged": [
+    "tests/press-feedback-check.mjs",
+    "tests/list-groups-check.mjs",
+    "tests/browser-check.mjs",
+    "tests/run-math.mjs",
+    "references/assets/ios-ui-kit.js"
+  ],
+  "originalTestFilesMissing": [],
+  "applicationChecks": 389,
+  "originalChecks": {
+    "press": 48,
+    "lists": 39,
+    "browser": 65
+  },
+  "recordingFrames": 765
+}

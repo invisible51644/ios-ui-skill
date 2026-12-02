@@ -1,0 +1,18 @@
+# Public repository scope.
+#
+# Fail-safe whitelist: ignore everything in the workspace root first, then
+# re-include only what belongs in the public repository. Private notes, demos,
+# internal reports, build output and the Studio workspace stay local by default.
+#
+# Note: Git does not support trailing comments on a pattern line. Keep every
+# comment on its own line. Previous rules such as `docs/   # notes` silently
+# matched nothing, which is why this file uses an allowlist instead.
+
+/*
+!/.gitignore
+!/README.md
+!/INSTALL.md
+!/LICENSE
+!/THIRD-PARTY-NOTICES.md
+!/CHANGELOG.md
+!/ios-ui/

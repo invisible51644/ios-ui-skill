@@ -1,0 +1,3380 @@
+{
+  "method": "Continuous timed viewport screenshots with real CDP touch; timestamp-paced VFR, no selected keyframes",
+  "width": 394,
+  "height": 900,
+  "frames": 100,
+  "duration": 12.595999956130981,
+  "observations": [
+    {
+      "theme": "light",
+      "taps": {
+        "changes": 5,
+        "releases": [
+          {
+            "t": 506.09999999403954,
+            "phase": "tapping",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(52, 199, 89)"
+          },
+          {
+            "t": 1042.0999999940395,
+            "phase": "tapping",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.39004119746440447,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgba(120, 120, 128, 0.24)"
+          },
+          {
+            "t": 1204.5999999940395,
+            "phase": "tapping",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.47893640934432097,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(52, 199, 89)"
+          },
+          {
+            "t": 1290,
+            "phase": "tapping",
+            "x": 15.132962225423734,
+            "velocity": 26.66383002640134,
+            "morph": 0.5755473775523885,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgba(120, 120, 128, 0.24)"
+          },
+          {
+            "t": 1374.699999988079,
+            "phase": "tapping",
+            "x": 5.124155285616883,
+            "velocity": -27.56898467635593,
+            "morph": 0.5991717098046643,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(52, 199, 89)"
+          }
+        ],
+        "samples": [
+          {
+            "t": 316.9,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 332.8,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 350.2,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 366.9,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 382.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 400.3,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 416.6,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 433.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 450.2,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 466.9,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 483.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 500.2,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 516.9,
+            "phase": "tapping",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 533.6,
+            "phase": "tapping",
+            "x": 3.282062236826535,
+            "velocity": 266.20920003368855,
+            "morph": 0.1372679689674563,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 550.2,
+            "phase": "tapping",
+            "x": 7.345327964864206,
+            "velocity": 221.10667503070232,
+            "morph": 0.26494262383495243,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 566.8,
+            "phase": "tapping",
+            "x": 10.672282120349234,
+            "velocity": 180.42007502773393,
+            "morph": 0.37647546592868475,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 583.5,
+            "phase": "tapping",
+            "x": 13.358145935784966,
+            "velocity": 143.86687502476582,
+            "morph": 0.4648715278125628,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 600.2,
+            "phase": "tapping",
+            "x": 15.482669418673627,
+            "velocity": 111.26430002177952,
+            "morph": 0.524163714960292,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 616.8,
+            "phase": "tapping",
+            "x": 17.097660871512414,
+            "velocity": 82.84507501879327,
+            "morph": 0.5494331930741739,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 633.5,
+            "phase": "tapping",
+            "x": 18.26711468679974,
+            "velocity": 58.741875015825094,
+            "morph": 0.5388704060198719,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 650.2,
+            "phase": "tapping",
+            "x": 19.074634419539084,
+            "velocity": 38.66430001283883,
+            "morph": 0.4928204488136192,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 666.9,
+            "phase": "tapping",
+            "x": 19.58178962222856,
+            "velocity": 22.770075009852604,
+            "morph": 0.41413678218542843,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 683.5,
+            "phase": "tapping",
+            "x": 19.858442239868165,
+            "velocity": 11.059200006866462,
+            "morph": 0.30795057929513253,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 699.2,
+            "phase": "tapping",
+            "x": 19.97409941995751,
+            "velocity": 3.5643000038981434,
+            "morph": 0.18207813200372502,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 716.9,
+            "phase": "tapping",
+            "x": 19.999432547496674,
+            "velocity": 0.27907500109076055,
+            "morph": 0.05185390915460212,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 732.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 750.3,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 766.8,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 782.6,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 799.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 815.9,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 833.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 850.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 866.9,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 883.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 900.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 933.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 950.2,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 966.9,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 983.6,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.12422594224283472,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1000.2,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.20996122699597608,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1016.9,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.2856066202568946,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1033.5,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.34608164255770746,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1050.2,
+            "phase": "tapping",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.39004119746440447,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1066.9,
+            "phase": "tapping",
+            "x": 17.44705258076506,
+            "velocity": -273.8940750341712,
+            "morph": 0.42214930007899387,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1083.5,
+            "phase": "tapping",
+            "x": 13.261096962719325,
+            "velocity": -228.1152000311849,
+            "morph": 0.47904551407689305,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1100.2,
+            "phase": "tapping",
+            "x": 9.82338138222631,
+            "velocity": -186.75630002821683,
+            "morph": 0.5261919900048349,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1116.8,
+            "phase": "tapping",
+            "x": 7.022973829280012,
+            "velocity": -149.31907502523052,
+            "morph": 0.5587105014708631,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1133.5,
+            "phase": "pressed",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.5718156448013252,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1150.1,
+            "phase": "pressed",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.5598245693528446,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1166.9,
+            "phase": "pressed",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.5382863589151483,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1183.5,
+            "phase": "pressed",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.5149389184788308,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1199.2,
+            "phase": "pressed",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.4944700097912168,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1216.9,
+            "phase": "tapping",
+            "x": 4.824452813885834,
+            "velocity": -29.062968755565603,
+            "morph": 0.47893640934432097,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1232.5,
+            "phase": "tapping",
+            "x": 7.6153916610229935,
+            "velocity": 198.78986096608492,
+            "morph": 0.5110155469759858,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1249.2,
+            "phase": "tapping",
+            "x": 10.464873448818988,
+            "velocity": 166.9899571018818,
+            "morph": 0.54550849720841,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1266.9,
+            "phase": "tapping",
+            "x": 12.990567768154694,
+            "velocity": 136.01744303955022,
+            "morph": 0.573371772178138,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1282.5,
+            "phase": "pressed",
+            "x": 15.132962225423734,
+            "velocity": 26.66383002640134,
+            "morph": 0.5876442159161315,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1299.2,
+            "phase": "tapping",
+            "x": 15.132962225423734,
+            "velocity": 26.66383002640134,
+            "morph": 0.5755473775523885,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1316.1,
+            "phase": "tapping",
+            "x": 12.99512052220726,
+            "velocity": -205.0781776127147,
+            "morph": 0.5876721317213589,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1333.5,
+            "phase": "tapping",
+            "x": 9.828282341049462,
+            "velocity": -170.23583730438224,
+            "morph": 0.6055825684029921,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1349.9,
+            "phase": "tapping",
+            "x": 7.153792204986188,
+            "velocity": -137.74952896865508,
+            "morph": 0.616134677903232,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1366.2,
+            "phase": "pressed",
+            "x": 5.124155285616883,
+            "velocity": -27.56898467635593,
+            "morph": 0.6147452878348658,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1383.5,
+            "phase": "tapping",
+            "x": 5.124155285616883,
+            "velocity": -27.56898467635593,
+            "morph": 0.5991717098046643,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1400.2,
+            "phase": "tapping",
+            "x": 7.165100234035501,
+            "velocity": 202.23056353302576,
+            "morph": 0.6080300802001856,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1416.5,
+            "phase": "tapping",
+            "x": 10.254792189738684,
+            "velocity": 168.31101571549073,
+            "morph": 0.6209139665242481,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1432.9,
+            "phase": "tapping",
+            "x": 12.748867629097768,
+            "velocity": 138.20455598400846,
+            "morph": 0.6268867303956454,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1449.8,
+            "phase": "tapping",
+            "x": 14.787464962326746,
+            "velocity": 110.9050007968704,
+            "morph": 0.6226684055188331,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1466.9,
+            "phase": "tapping",
+            "x": 16.44608534920883,
+            "velocity": 85.91252177164722,
+            "morph": 0.604470140954068,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1483.5,
+            "phase": "tapping",
+            "x": 17.72205632006407,
+            "velocity": 63.867579807730024,
+            "morph": 0.5694587476815491,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1500.1,
+            "phase": "tapping",
+            "x": 18.62628405023392,
+            "velocity": 45.587918683921544,
+            "morph": 0.5183979943109496,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1516.9,
+            "phase": "tapping",
+            "x": 19.252586849613664,
+            "velocity": 30.38264838723459,
+            "morph": 0.45059953140691517,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1533.1,
+            "phase": "tapping",
+            "x": 19.655637211118126,
+            "velocity": 18.12435730767698,
+            "morph": 0.3661947505886972,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1550.2,
+            "phase": "tapping",
+            "x": 19.87370907660336,
+            "velocity": 9.286097307219766,
+            "morph": 0.27195489401878614,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1566.9,
+            "phase": "tapping",
+            "x": 19.97524649582412,
+            "velocity": 3.133354958184238,
+            "morph": 0.16208724164137966,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1583.5,
+            "phase": "tapping",
+            "x": 19.99936219815624,
+            "velocity": 0.2733436470922839,
+            "morph": 0.04845003358406888,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1600.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1616.9,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1633.6,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1650.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1666.9,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1683.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 1700.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          }
+        ]
+      },
+      "final": {
+        "phase": "idle",
+        "x": 20,
+        "velocity": 0,
+        "morph": 0,
+        "value": true,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    },
+    {
+      "theme": "dark",
+      "taps": {
+        "changes": 5,
+        "releases": [
+          {
+            "t": 6842.300000011921,
+            "phase": "tapping",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.34548731942087996,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(48, 209, 88)"
+          },
+          {
+            "t": 7306,
+            "phase": "tapping",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgba(120, 120, 128, 0.34)"
+          },
+          {
+            "t": 7390.199999988079,
+            "phase": "tapping",
+            "x": 6.757613641632528,
+            "velocity": -36.38341874688631,
+            "morph": 0.4601462195609687,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(48, 209, 88)"
+          },
+          {
+            "t": 7473.699999988079,
+            "phase": "tapping",
+            "x": 15.467587683035113,
+            "velocity": 24.29813608197633,
+            "morph": 0.5670633409607279,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgba(120, 120, 128, 0.34)"
+          },
+          {
+            "t": 7557.800000011921,
+            "phase": "tapping",
+            "x": 5.214951879385529,
+            "velocity": -28.097801076681737,
+            "morph": 0.5979493145767456,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            },
+            "track": "rgb(48, 209, 88)"
+          }
+        ],
+        "samples": [
+          {
+            "t": 6583.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6600.1,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6616.8,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6633.4,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6649.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6666.8,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6683.4,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6699.6,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6715.8,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6733.5,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6750,
+            "phase": "idle",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6766.8,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6783.4,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6799.2,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.1237026856814046,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6816.1,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.2050207778062619,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6833.3,
+            "phase": "pressed",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.28270835218888124,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6850.1,
+            "phase": "tapping",
+            "x": 0,
+            "velocity": 0,
+            "morph": 0.34548731942087996,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6866.8,
+            "phase": "tapping",
+            "x": 2.607668927500102,
+            "velocity": 273.3210749999989,
+            "morph": 0.383510144634848,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6882.5,
+            "phase": "tapping",
+            "x": 6.78447378000004,
+            "velocity": 227.5922999999995,
+            "morph": 0.44965756771380044,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6900.1,
+            "phase": "tapping",
+            "x": 10.045308437500001,
+            "velocity": 188.41687499999998,
+            "morph": 0.502673464098328,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6916.8,
+            "phase": "tapping",
+            "x": 13.006847677500055,
+            "velocity": 148.8960749999992,
+            "morph": 0.5454373565886833,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6933.5,
+            "phase": "tapping",
+            "x": 15.210338780000022,
+            "velocity": 115.69229999999966,
+            "morph": 0.5648736735086048,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6950.1,
+            "phase": "tapping",
+            "x": 16.8942578125,
+            "velocity": 86.67187499999999,
+            "morph": 0.560340805916539,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6966.8,
+            "phase": "tapping",
+            "x": 18.122276427500022,
+            "velocity": 61.97107499999949,
+            "morph": 0.5304327307773755,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 6983.4,
+            "phase": "tapping",
+            "x": 18.978703780000007,
+            "velocity": 41.2922999999998,
+            "morph": 0.47487353155074097,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7000.1,
+            "phase": "tapping",
+            "x": 19.52224255999999,
+            "velocity": 24.88320000000031,
+            "morph": 0.3961326443130924,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7016.8,
+            "phase": "tapping",
+            "x": 19.828955177500006,
+            "velocity": 12.54607499999977,
+            "morph": 0.2966903269806486,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7032.5,
+            "phase": "tapping",
+            "x": 19.96456878,
+            "velocity": 4.392299999999935,
+            "morph": 0.18178255786141506,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7049.2,
+            "phase": "tapping",
+            "x": 19.9984646875,
+            "velocity": 0.5418749999999994,
+            "morph": 0.06490408006236226,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7066.8,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7100.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7116.8,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7133.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7149.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7166.3,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7183.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7200.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7216.8,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7232.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7249.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7265.8,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7283.4,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7300.2,
+            "phase": "pressed",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7315.8,
+            "phase": "tapping",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0.04416834196857301,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7332.5,
+            "phase": "tapping",
+            "x": 16.958672390898023,
+            "velocity": -268.7586749830747,
+            "morph": 0.13011772997757626,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7350.1,
+            "phase": "tapping",
+            "x": 12.854712938668252,
+            "velocity": -223.43069998456835,
+            "morph": 0.2583810330877081,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7365.8,
+            "phase": "tapping",
+            "x": 9.309687498925934,
+            "velocity": -180.18749998614106,
+            "morph": 0.3770843698987807,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7382.4,
+            "phase": "pressed",
+            "x": 6.757613641632528,
+            "velocity": -36.38341874688631,
+            "morph": 0.46124217988155897,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7400.2,
+            "phase": "tapping",
+            "x": 6.757613641632528,
+            "velocity": -36.38341874688631,
+            "morph": 0.4601462195609687,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7416.8,
+            "phase": "tapping",
+            "x": 8.842365226877995,
+            "velocity": 177.19906998635352,
+            "morph": 0.4901078355438042,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7432.8,
+            "phase": "tapping",
+            "x": 11.532950476297179,
+            "velocity": 147.423961532137,
+            "morph": 0.5312685700969864,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7449.2,
+            "phase": "tapping",
+            "x": 13.679474298357945,
+            "velocity": 121.31527258892692,
+            "morph": 0.5623694442667113,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7466.8,
+            "phase": "pressed",
+            "x": 15.467587683035113,
+            "velocity": 24.29813608197633,
+            "morph": 0.5809936378876064,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7483.5,
+            "phase": "tapping",
+            "x": 15.467587683035113,
+            "velocity": 24.29813608197633,
+            "morph": 0.5670633409607279,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7500.1,
+            "phase": "tapping",
+            "x": 13.094713344732519,
+            "velocity": -207.63287545810115,
+            "morph": 0.5814306865438779,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7516.8,
+            "phase": "tapping",
+            "x": 9.941569974924846,
+            "velocity": -172.79669714272592,
+            "morph": 0.6005549674910506,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7533.5,
+            "phase": "tapping",
+            "x": 7.326067994564891,
+            "velocity": -140.97629240138082,
+            "morph": 0.6122014821279664,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7549.1,
+            "phase": "pressed",
+            "x": 5.214951879385529,
+            "velocity": -28.097801076681737,
+            "morph": 0.6122046417636057,
+            "value": false,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7566.8,
+            "phase": "tapping",
+            "x": 5.214951879385529,
+            "velocity": -28.097801076681737,
+            "morph": 0.5979493145767456,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7583.5,
+            "phase": "tapping",
+            "x": 7.2835966976294495,
+            "velocity": 200.57418457997733,
+            "morph": 0.6071397106982982,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7600.1,
+            "phase": "tapping",
+            "x": 10.34769152926862,
+            "velocity": 166.8987055457876,
+            "morph": 0.6202215200361816,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7616.8,
+            "phase": "tapping",
+            "x": 12.86158839323965,
+            "velocity": 136.48970567419437,
+            "morph": 0.6263505268811514,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7633.5,
+            "phase": "tapping",
+            "x": 14.90696341050585,
+            "velocity": 108.98081147277078,
+            "morph": 0.6217816975390446,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7650.1,
+            "phase": "tapping",
+            "x": 16.5187627000739,
+            "velocity": 84.56446882411576,
+            "morph": 0.6033497321618728,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7666.8,
+            "phase": "tapping",
+            "x": 17.742301881842337,
+            "velocity": 63.35916140760525,
+            "morph": 0.5691562595905597,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7683.5,
+            "phase": "tapping",
+            "x": 18.64371059867573,
+            "velocity": 45.10940359171638,
+            "morph": 0.5177320886028043,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7699.1,
+            "phase": "tapping",
+            "x": 19.266171165449396,
+            "velocity": 29.952197328596082,
+            "morph": 0.4493359488419091,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7715.8,
+            "phase": "tapping",
+            "x": 19.64126938130692,
+            "velocity": 18.587078688760705,
+            "morph": 0.3712133395550966,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7733.5,
+            "phase": "tapping",
+            "x": 19.870751829778442,
+            "velocity": 9.41127453069585,
+            "morph": 0.27452815363626026,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7750.1,
+            "phase": "tapping",
+            "x": 19.97601518670271,
+            "velocity": 3.061891059228506,
+            "morph": 0.16083170583589346,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7765.9,
+            "phase": "tapping",
+            "x": 19.999392872328368,
+            "velocity": 0.26396855288339305,
+            "morph": 0.04778338214679605,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7782.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7799.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7816.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7833.4,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7850.1,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7866.2,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          },
+          {
+            "t": 7883.5,
+            "phase": "idle",
+            "x": 20,
+            "velocity": 0,
+            "morph": 0,
+            "value": true,
+            "material": "webgl",
+            "travel": 20,
+            "elasticLimit": 4,
+            "bounds": {
+              "left": -10,
+              "right": 61,
+              "top": -6,
+              "bottom": 37
+            }
+          }
+        ]
+      },
+      "final": {
+        "phase": "idle",
+        "x": 20,
+        "velocity": 0,
+        "morph": 0,
+        "value": true,
+        "material": "webgl",
+        "travel": 20,
+        "elasticLimit": 4,
+        "bounds": {
+          "left": -10,
+          "right": 61,
+          "top": -6,
+          "bottom": 37
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "file": "frame-00000.jpg",
+      "timestamp": 1796209178.517
+    },
+    {
+      "file": "frame-00001.jpg",
+      "timestamp": 1796209178.603
+    },
+    {
+      "file": "frame-00002.jpg",
+      "timestamp": 1796209178.685
+    },
+    {
+      "file": "frame-00003.jpg",
+      "timestamp": 1796209178.777
+    },
+    {
+      "file": "frame-00004.jpg",
+      "timestamp": 1796209178.858
+    },
+    {
+      "file": "frame-00005.jpg",
+      "timestamp": 1796209178.942
+    },
+    {
+      "file": "frame-00006.jpg",
+      "timestamp": 1796209179.036
+    },
+    {
+      "file": "frame-00007.jpg",
+      "timestamp": 1796209179.119
+    },
+    {
+      "file": "frame-00008.jpg",
+      "timestamp": 1796209179.228
+    },
+    {
+      "file": "frame-00009.jpg",
+      "timestamp": 1796209179.293
+    },
+    {
+      "file": "frame-00010.jpg",
+      "timestamp": 1796209179.396
+    },
+    {
+      "file": "frame-00011.jpg",
+      "timestamp": 1796209179.476
+    },
+    {
+      "file": "frame-00012.jpg",
+      "timestamp": 1796209179.558
+    },
+    {
+      "file": "frame-00013.jpg",
+      "timestamp": 1796209179.638
+    },
+    {
+      "file": "frame-00014.jpg",
+      "timestamp": 1796209179.922
+    },
+    {
+      "file": "frame-00015.jpg",
+      "timestamp": 1796209180.026
+    },
+    {
+      "file": "frame-00016.jpg",
+      "timestamp": 1796209180.106
+    },
+    {
+      "file": "frame-00017.jpg",
+      "timestamp": 1796209180.208
+    },
+    {
+      "file": "frame-00018.jpg",
+      "timestamp": 1796209180.307
+    },
+    {
+      "file": "frame-00019.jpg",
+      "timestamp": 1796209180.407
+    },
+    {
+      "file": "frame-00020.jpg",
+      "timestamp": 1796209180.473
+    },
+    {
+      "file": "frame-00021.jpg",
+      "timestamp": 1796209180.552
+    },
+    {
+      "file": "frame-00022.jpg",
+      "timestamp": 1796209180.619
+    },
+    {
+      "file": "frame-00023.jpg",
+      "timestamp": 1796209180.735
+    },
+    {
+      "file": "frame-00024.jpg",
+      "timestamp": 1796209180.823
+    },
+    {
+      "file": "frame-00025.jpg",
+      "timestamp": 1796209181.288
+    },
+    {
+      "file": "frame-00026.jpg",
+      "timestamp": 1796209181.358
+    },
+    {
+      "file": "frame-00027.jpg",
+      "timestamp": 1796209181.451
+    },
+    {
+      "file": "frame-00028.jpg",
+      "timestamp": 1796209181.551
+    },
+    {
+      "file": "frame-00029.jpg",
+      "timestamp": 1796209181.651
+    },
+    {
+      "file": "frame-00030.jpg",
+      "timestamp": 1796209181.733
+    },
+    {
+      "file": "frame-00031.jpg",
+      "timestamp": 1796209181.834
+    },
+    {
+      "file": "frame-00032.jpg",
+      "timestamp": 1796209181.903
+    },
+    {
+      "file": "frame-00033.jpg",
+      "timestamp": 1796209181.971
+    },
+    {
+      "file": "frame-00034.jpg",
+      "timestamp": 1796209182.037
+    },
+    {
+      "file": "frame-00035.jpg",
+      "timestamp": 1796209182.153
+    },
+    {
+      "file": "frame-00036.jpg",
+      "timestamp": 1796209182.721
+    },
+    {
+      "file": "frame-00037.jpg",
+      "timestamp": 1796209182.841
+    },
+    {
+      "file": "frame-00038.jpg",
+      "timestamp": 1796209182.957
+    },
+    {
+      "file": "frame-00039.jpg",
+      "timestamp": 1796209183.037
+    },
+    {
+      "file": "frame-00040.jpg",
+      "timestamp": 1796209183.121
+    },
+    {
+      "file": "frame-00041.jpg",
+      "timestamp": 1796209183.22
+    },
+    {
+      "file": "frame-00042.jpg",
+      "timestamp": 1796209183.286
+    },
+    {
+      "file": "frame-00043.jpg",
+      "timestamp": 1796209183.356
+    },
+    {
+      "file": "frame-00044.jpg",
+      "timestamp": 1796209183.47
+    },
+    {
+      "file": "frame-00045.jpg",
+      "timestamp": 1796209183.57
+    },
+    {
+      "file": "frame-00046.jpg",
+      "timestamp": 1796209183.633
+    },
+    {
+      "file": "frame-00047.jpg",
+      "timestamp": 1796209183.72
+    },
+    {
+      "file": "frame-00048.jpg",
+      "timestamp": 1796209183.804
+    },
+    {
+      "file": "frame-00049.jpg",
+      "timestamp": 1796209184.605
+    },
+    {
+      "file": "frame-00050.jpg",
+      "timestamp": 1796209184.702
+    },
+    {
+      "file": "frame-00051.jpg",
+      "timestamp": 1796209184.787
+    },
+    {
+      "file": "frame-00052.jpg",
+      "timestamp": 1796209184.868
+    },
+    {
+      "file": "frame-00053.jpg",
+      "timestamp": 1796209184.938
+    },
+    {
+      "file": "frame-00054.jpg",
+      "timestamp": 1796209185.042
+    },
+    {
+      "file": "frame-00055.jpg",
+      "timestamp": 1796209185.124
+    },
+    {
+      "file": "frame-00056.jpg",
+      "timestamp": 1796209185.215
+    },
+    {
+      "file": "frame-00057.jpg",
+      "timestamp": 1796209185.314
+    },
+    {
+      "file": "frame-00058.jpg",
+      "timestamp": 1796209185.401
+    },
+    {
+      "file": "frame-00059.jpg",
+      "timestamp": 1796209185.485
+    },
+    {
+      "file": "frame-00060.jpg",
+      "timestamp": 1796209185.575
+    },
+    {
+      "file": "frame-00061.jpg",
+      "timestamp": 1796209185.656
+    },
+    {
+      "file": "frame-00062.jpg",
+      "timestamp": 1796209185.738
+    },
+    {
+      "file": "frame-00063.jpg",
+      "timestamp": 1796209185.821
+    },
+    {
+      "file": "frame-00064.jpg",
+      "timestamp": 1796209186.096
+    },
+    {
+      "file": "frame-00065.jpg",
+      "timestamp": 1796209186.191
+    },
+    {
+      "file": "frame-00066.jpg",
+      "timestamp": 1796209186.27
+    },
+    {
+      "file": "frame-00067.jpg",
+      "timestamp": 1796209186.358
+    },
+    {
+      "file": "frame-00068.jpg",
+      "timestamp": 1796209186.457
+    },
+    {
+      "file": "frame-00069.jpg",
+      "timestamp": 1796209186.557
+    },
+    {
+      "file": "frame-00070.jpg",
+      "timestamp": 1796209186.638
+    },
+    {
+      "file": "frame-00071.jpg",
+      "timestamp": 1796209186.755
+    },
+    {
+      "file": "frame-00072.jpg",
+      "timestamp": 1796209186.838
+    },
+    {
+      "file": "frame-00073.jpg",
+      "timestamp": 1796209186.97
+    },
+    {
+      "file": "frame-00074.jpg",
+      "timestamp": 1796209187.556
+    },
+    {
+      "file": "frame-00075.jpg",
+      "timestamp": 1796209187.647
+    },
+    {
+      "file": "frame-00076.jpg",
+      "timestamp": 1796209187.752
+    },
+    {
+      "file": "frame-00077.jpg",
+      "timestamp": 1796209187.84
+    },
+    {
+      "file": "frame-00078.jpg",
+      "timestamp": 1796209187.939
+    },
+    {
+      "file": "frame-00079.jpg",
+      "timestamp": 1796209188.045
+    },
+    {
+      "file": "frame-00080.jpg",
+      "timestamp": 1796209188.119
+    },
+    {
+      "file": "frame-00081.jpg",
+      "timestamp": 1796209188.186
+    },
+    {
+      "file": "frame-00082.jpg",
+      "timestamp": 1796209188.255
+    },
+    {
+      "file": "frame-00083.jpg",
+      "timestamp": 1796209188.404
+    },
+    {
+      "file": "frame-00084.jpg",
+      "timestamp": 1796209188.973
+    },
+    {
+      "file": "frame-00085.jpg",
+      "timestamp": 1796209189.092
+    },
+    {
+      "file": "frame-00086.jpg",
+      "timestamp": 1796209189.201
+    },
+    {
+      "file": "frame-00087.jpg",
+      "timestamp": 1796209189.316
+    },
+    {
+      "file": "frame-00088.jpg",
+      "timestamp": 1796209189.435
+    },
+    {
+      "file": "frame-00089.jpg",
+      "timestamp": 1796209189.539
+    },
+    {
+      "file": "frame-00090.jpg",
+      "timestamp": 1796209189.62
+    },
+    {
+      "file": "frame-00091.jpg",
+      "timestamp": 1796209189.703
+    },
+    {
+      "file": "frame-00092.jpg",
+      "timestamp": 1796209189.785
+    },
+    {
+      "file": "frame-00093.jpg",
+      "timestamp": 1796209189.886
+    },
+    {
+      "file": "frame-00094.jpg",
+      "timestamp": 1796209189.952
+    },
+    {
+      "file": "frame-00095.jpg",
+      "timestamp": 1796209190.036
+    },
+    {
+      "file": "frame-00096.jpg",
+      "timestamp": 1796209190.122
+    },
+    {
+      "file": "frame-00097.jpg",
+      "timestamp": 1796209190.919
+    },
+    {
+      "file": "frame-00098.jpg",
+      "timestamp": 1796209191.015
+    },
+    {
+      "file": "frame-00099.jpg",
+      "timestamp": 1796209191.113
+    }
+  ]
+}

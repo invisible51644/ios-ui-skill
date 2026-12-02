@@ -1,0 +1,233 @@
+{
+  "generatedAt": "2026-12-02T04:39:21.413Z",
+  "browser": "Chrome/156.0.8078.73 (CDP Headless Chromium, SwiftShader WebGL)",
+  "initial": [
+    {
+      "id": "single-group",
+      "width": 353,
+      "height": 52,
+      "count": 1,
+      "state": "single",
+      "kind": "pill",
+      "radius": 26,
+      "power": 2
+    },
+    {
+      "id": "double-group",
+      "width": 353,
+      "height": 104,
+      "count": 2,
+      "state": "multiple",
+      "kind": "continuous",
+      "radius": 26,
+      "power": 2.5
+    },
+    {
+      "id": "triple-group",
+      "width": 353,
+      "height": 156,
+      "count": 3,
+      "state": "multiple",
+      "kind": "continuous",
+      "radius": 26,
+      "power": 2.5
+    },
+    {
+      "id": "six-group",
+      "width": 353,
+      "height": 312,
+      "count": 6,
+      "state": "multiple",
+      "kind": "continuous",
+      "radius": 26,
+      "power": 2.5
+    },
+    {
+      "id": "dynamic-group",
+      "width": 353,
+      "height": 52,
+      "count": 1,
+      "state": "single",
+      "kind": "pill",
+      "radius": 26,
+      "power": 2
+    }
+  ],
+  "results": [
+    {
+      "name": "Actual phone viewport is 393 CSS pixels",
+      "pass": true
+    },
+    {
+      "name": "Single visible row has half-height capsule",
+      "pass": true,
+      "detail": {
+        "id": "single-group",
+        "width": 353,
+        "height": 52,
+        "count": 1,
+        "state": "single",
+        "kind": "pill",
+        "radius": 26,
+        "power": 2
+      }
+    },
+    {
+      "name": "2/3/6 rows keep continuous corners with capped radius",
+      "pass": true
+    },
+    {
+      "name": "Adding rows extends height without increasing radius",
+      "pass": true
+    },
+    {
+      "name": "Continuous corner is actually painted, without a second circular clip",
+      "pass": true,
+      "detail": {
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "name": "Ordinary content card uses continuous surface shape, not list capsule",
+      "pass": true
+    },
+    {
+      "name": "Parallel dynamic actions share equal width and height",
+      "pass": true
+    },
+    {
+      "name": "Bulk initialization is idempotent",
+      "pass": true
+    },
+    {
+      "name": "1 to 2 changes capsule to continuous",
+      "pass": true
+    },
+    {
+      "name": "Hidden first row is excluded",
+      "pass": true
+    },
+    {
+      "name": "First visible row has no leading separator",
+      "pass": true
+    },
+    {
+      "name": "3 to 1 restores capsule",
+      "pass": true
+    },
+    {
+      "name": "All hidden empties surface and active geometry",
+      "pass": true
+    },
+    {
+      "name": "An empty group recovers when row is shown",
+      "pass": true
+    },
+    {
+      "name": "Inline display:none is excluded",
+      "pass": true
+    },
+    {
+      "name": "visibility:hidden is excluded without requiring a resize",
+      "pass": true
+    },
+    {
+      "name": "Class-based hidden row is excluded",
+      "pass": true
+    },
+    {
+      "name": "Ancestor visibility changes are observed",
+      "pass": true
+    },
+    {
+      "name": "Wrapped text remains one semantic item and uses a safe tall shape",
+      "pass": true
+    },
+    {
+      "name": "Wrapped text box fits inside shared clip",
+      "pass": true
+    },
+    {
+      "name": "200% font triggers actual row-height remeasurement",
+      "pass": true
+    },
+    {
+      "name": "Multi-row corners remain bounded with large fonts",
+      "pass": true
+    },
+    {
+      "name": "200% text does not cause horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "200% wrapped text fits its continuous clip",
+      "pass": true
+    },
+    {
+      "name": "Removing every node then adding one restores the capsule",
+      "pass": true
+    },
+    {
+      "name": "Rapid batched add/remove converges to actual final state",
+      "pass": true
+    },
+    {
+      "name": "Hide/remove/add resets controls to the new visible item",
+      "pass": true
+    },
+    {
+      "name": "Custom semantic row selector reuses the same engine",
+      "pass": true
+    },
+    {
+      "name": "Destroy removes observers and restores attributes/styles",
+      "pass": true
+    },
+    {
+      "name": "Observers settle without self-triggering feedback loops",
+      "pass": true
+    },
+    {
+      "name": "light list groups fit actual 320px viewport",
+      "pass": true
+    },
+    {
+      "name": "light list groups fit actual 375px viewport",
+      "pass": true
+    },
+    {
+      "name": "light list groups fit actual 393px viewport",
+      "pass": true
+    },
+    {
+      "name": "light list groups fit actual 430px viewport",
+      "pass": true
+    },
+    {
+      "name": "dark list groups fit actual 320px viewport",
+      "pass": true
+    },
+    {
+      "name": "dark list groups fit actual 375px viewport",
+      "pass": true
+    },
+    {
+      "name": "dark list groups fit actual 393px viewport",
+      "pass": true
+    },
+    {
+      "name": "dark list groups fit actual 430px viewport",
+      "pass": true
+    },
+    {
+      "name": "Existing continuous/concentric fixture still passes",
+      "pass": true
+    }
+  ],
+  "passed": 39,
+  "failed": 0
+}

@@ -1,0 +1,20 @@
+/* iOS UI v3.2.0 — MIT. Scoped menu styles; never reuse .inset-group. */
+.ios-context-shell{position:fixed;inset:auto;margin:0;padding:0;border:0;background:transparent;color:var(--label-primary);overflow:visible;width:min(280px,calc(100vw - 24px));z-index:10000;isolation:isolate}
+.ios-context-shell:focus{outline:none}.ios-context-shell::backdrop{background:transparent}
+.ios-context-menu{position:relative;width:100%;overflow-y:auto;overscroll-behavior:contain;border-radius:26px;box-shadow:none}
+.ios-context-shell{filter:drop-shadow(0 10px 22px #0003)}
+.ios-context-content{padding:6px;position:relative;z-index:2}
+.ios-context-item{display:grid;grid-template-columns:24px minmax(0,1fr);align-items:center;gap:12px;width:100%;min-height:48px;padding:12px 14px;border:0;border-radius:16px;text-align:start;background:transparent;color:var(--lg-ink,var(--label-primary));font:inherit;font-size:1rem;line-height:1.4;touch-action:manipulation;transition:background-color 100ms ease}
+.ios-context-item__icon{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;pointer-events:none}
+.ios-context-item__icon svg{display:block;width:22px;height:22px;stroke-width:1.8}
+.ios-context-item__label{overflow-wrap:anywhere}.ios-context-item.is-pressed,.ios-context-item:active{background:var(--press-fill-strong,rgba(120,120,128,.22))}
+.ios-context-item:focus-visible{outline:2px solid var(--link-fg);outline-offset:-3px;background:var(--press-fill,rgba(120,120,128,.14))}
+.ios-context-item.is-destructive{color:var(--status-danger-fg,#bf112b)}.ios-context-item:disabled{opacity:.4}
+.ios-context-separator{height:1px;transform:scaleY(.5);background:var(--separator);margin:5px 12px}
+@media(hover:hover) and (pointer:fine){.ios-context-item:hover:not(:disabled){background:var(--press-fill,rgba(120,120,128,.14))}}
+@media(prefers-reduced-motion:reduce){.ios-context-item{transition-duration:100ms}}
+@media(prefers-contrast:more){.ios-context-menu{outline:1.5px solid var(--lg-ink,var(--label-primary))}}
+
+.ios-context-reactions{display:flex;justify-content:space-around;padding:4px 0 8px;margin-bottom:4px}.ios-context-reactions button{width:44px;min-height:44px;border:0;border-radius:50%;background:transparent;font-size:23px}.ios-context-reactions button:active{background:var(--press-fill)}
+
+.ios-context-item__label{width:fit-content;max-width:100%;justify-self:start}

@@ -1,0 +1,23 @@
+// Continuous actual chat integration recording; no production UI changes.
+import fs from 'node:fs/promises';
+export async function recordChatSwitchTempo(p,base,framesDirectory,capture=async()=>{}){
+ await fs.mkdir(framesDirectory,{recursive:true});
+ await p.cdp('Emulation.setDeviceMetricsOverride',{width:394,height:900,deviceScaleFactor:1,mobile:true});await p.cdp('Emulation.setTouchEmulationEnabled',{enabled:true});await p.goto(base+'/tests/chat-context-demo.html');if(await p.evaluate(()=>document.querySelector('[data-conv-id]').getBoundingClientRect().width>0))await p.click('[data-conv-id] >> nth=0');await p.click('#contactHeaderBtn');await p.waitForSelector('#swPin.ios-switch--liquid');
+ await p.evaluate(()=>{window.__chatSwitch=IOSUIKit.setupLiquidSwitch(document.querySelector('#swPin'));window.__chatSamples=[];window.__chatReleases=[];window.__chatChanges=0;document.querySelector('#swPin').addEventListener('pointerup',()=>__chatReleases.push({t:performance.now(),...__chatSwitch.state,track:getComputedStyle(document.querySelector('#swPin .ios-switch__track')).backgroundColor}));document.querySelector('#swPin').addEventListener('change',()=>__chatChanges++);function f(t){__chatSamples.push({t,...__chatSwitch.state});requestAnimationFrame(f)}requestAnimationFrame(f);const caption=document.createElement('div');caption.id='record-caption';caption.style.cssText='position:fixed;z-index:10000;top:0;left:0;right:0;padding:8px 12px;background:#222;color:white;font:14px system-ui;pointer-events:none';document.body.append(caption)});
+ const sleep=ms=>new Promise(r=>setTimeout(r,ms)),records=[],observations=[];let running=true;
+ const collector=(async()=>{while(running){const shot=await p.cdp('Page.captureScreenshot',{format:'jpeg',quality:90,fromSurface:true,captureBeyondViewport:false});const file='frame-'+String(records.length).padStart(5,'0')+'.jpg';await fs.writeFile(framesDirectory+'/'+file,Buffer.from(shot.data,'base64'));records.push({file,timestamp:Date.now()/1000});await sleep(20)}})();
+ const caption=text=>p.evaluate(text=>document.querySelector('#record-caption').textContent=text,text);
+ const touch=(type,x,y,timestamp)=>p.cdp('Input.dispatchTouchEvent',{type,...(timestamp===undefined?{}:{timestamp}),touchPoints:['touchEnd','touchCancel'].includes(type)?[]:[{x,y,id:1}]});
+ const idle=()=>p.waitForFunction(()=>__chatSwitch.state.phase==='idle');
+ try{for(const theme of ['light','dark']){
+  await p.evaluate(theme=>{document.documentElement.dataset.theme=theme;__chatSwitch.refreshColors();__chatSwitch.setChecked(false,{animate:false});__chatSamples=[];__chatReleases=[];__chatChanges=0;document.querySelector('#swPin').scrollIntoView({block:'center'})},theme);await sleep(150);
+  const c=await p.evaluate(()=>{const r=document.querySelector('#swPin').getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}});
+  await caption(theme+' · 即时轻点 / 连续反向');for(let i=0;i<5;i++){const at=Date.now()/1000;await touch('touchStart',c.x,c.y,at);await touch('touchEnd',c.x,c.y,at+.025);await sleep(i===0?400:55)}await idle();
+  const taps=await p.evaluate(()=>({changes:__chatChanges,releases:__chatReleases.slice(),samples:__chatSamples.slice()}));if(taps.changes!==5||taps.releases.some((r,i)=>r.value!==(i%2===0)))throw new Error('Chat immediate tap/reversal failed');
+  for(const value of [false,true]){await p.evaluate(v=>__chatSwitch.setChecked(v,{animate:false}),value);await caption(theme+' · 持续按压 · '+(value?'开启':'关闭'));await touch('touchStart',c.x,c.y);await sleep(700);const held=await p.evaluate(()=>__chatSwitch.state);if(held.morph<.99)throw new Error('Chat hold expansion failed');await capture('chat-crystal-'+theme+'-'+(value?'on':'off'),p);await touch('touchCancel',c.x,c.y);await idle()}
+  await caption(theme+' · 慢拖 / 松手回弹');await p.evaluate(()=>__chatSwitch.setChecked(false,{animate:false}));await touch('touchStart',c.x,c.y);for(let i=1;i<=12;i++){await touch('touchMove',c.x+i,c.y);await sleep(35)}await touch('touchEnd',c.x+12,c.y);await idle();await sleep(250);
+  observations.push({theme,taps,final:await p.evaluate(()=>__chatSwitch.state)});
+ }}finally{running=false;await collector}
+ const concat=records.map((f,i)=>`file '${f.file}'\nduration ${i<records.length-1?Math.max(.001,records[i+1].timestamp-f.timestamp):.1}`).join('\n')+`\nfile '${records.at(-1).file}'\n`;await fs.writeFile(framesDirectory+'/frames.ffconcat',concat);
+ return{method:'Continuous timed viewport screenshots with real CDP touch; timestamp-paced VFR, no selected keyframes',width:394,height:900,frames:records.length,duration:records.at(-1).timestamp-records[0].timestamp,observations,records};
+}

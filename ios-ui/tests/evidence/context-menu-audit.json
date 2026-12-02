@@ -1,0 +1,36 @@
+{
+  "revision": "context-menu-icons.1",
+  "assets": {
+    "references/liquid-glass.js": "2e0d6ca3b69562ffb9231467a5b8bfcccc514181dfc1c36e008a67812bc211f3",
+    "references/assets/ios-icons.js": "bac32340b9a69b58aea0f91e8e6f4753bf097a4efe2c6b2ee69ebbd88c4720b5",
+    "references/assets/ios-context-menu.js": "1934e0fa75372a5b88552c6e64f1c1de818755b45dd114371cc9c966e1b8afa6",
+    "references/assets/ios-context-menu.css": "8ae11678827b71152b32f42cf154a5609620969287f1ffa83d83edb4b9e9fff3",
+    "references/assets/ios-glass-readability.js": "10c41f63a9e359973f6507bdc5bcfe153b5903d3daf8c2441f56b60661f06e45"
+  },
+  "passed": {
+    "context": 180,
+    "chat": 10,
+    "press": 48,
+    "lists": 39,
+    "optics": 65,
+    "switchApplications": 389
+  },
+  "screenshotFiles": [
+    "menu-dark-393-modal-pressed.png",
+    "menu-dark-393-modal.png",
+    "menu-dark-393-page-pressed.png",
+    "menu-dark-393-page.png",
+    "menu-dark-393-sheet-pressed.png",
+    "menu-dark-393-sheet.png",
+    "menu-light-393-modal-pressed.png",
+    "menu-light-393-modal.png",
+    "menu-light-393-page-pressed.png",
+    "menu-light-393-page.png",
+    "menu-light-393-sheet-pressed.png",
+    "menu-light-393-sheet.png",
+    "chat-context-dark.png",
+    "chat-context-light.png"
+  ],
+  "originalChatStylesPreserved": true,
+  "standaloneHtmlMatchesFixture": true
+}

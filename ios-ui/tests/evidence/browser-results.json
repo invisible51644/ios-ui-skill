@@ -1,0 +1,351 @@
+{
+  "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "results": [
+    {
+      "name": "Shape boundary and concentric math in browser",
+      "pass": true
+    },
+    {
+      "name": "Clipped interaction rejects corner and accepts center",
+      "pass": true
+    },
+    {
+      "name": "Resize updates adaptive radius and path",
+      "pass": true
+    },
+    {
+      "name": "All five shapes run actual WebGL",
+      "pass": true
+    },
+    {
+      "name": "High-DPI circle + derivative AA",
+      "pass": true
+    },
+    {
+      "name": "Small highlight softens; large highlight retained",
+      "pass": true
+    },
+    {
+      "name": "Local foreground samples meet their contrast target",
+      "pass": true
+    },
+    {
+      "name": "Clear foreground stays uncompensated",
+      "pass": true
+    },
+    {
+      "name": "Continuous shader follows shared geometry",
+      "pass": true
+    },
+    {
+      "name": "Continuous WebGL alpha and shared clip agree inside/outside",
+      "pass": true
+    },
+    {
+      "name": "Scroll renders new optical frames",
+      "pass": true
+    },
+    {
+      "name": "Large nav pixels preserved light scroll 0",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 0
+      }
+    },
+    {
+      "name": "Large nav pixels preserved light scroll 420",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 420
+      }
+    },
+    {
+      "name": "Large nav pixels preserved light scroll 840",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 840
+      }
+    },
+    {
+      "name": "Large nav pixels preserved dark scroll 0",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 0
+      }
+    },
+    {
+      "name": "Large nav pixels preserved dark scroll 420",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 420
+      }
+    },
+    {
+      "name": "Large nav pixels preserved dark scroll 840",
+      "pass": true,
+      "detail": {
+        "maxChannelDelta": 0,
+        "meanChannelDelta": 0,
+        "viewport": [
+          393,
+          852
+        ],
+        "lens": [
+          348,
+          58
+        ],
+        "dpr": 1,
+        "scrollY": 840
+      }
+    },
+    {
+      "name": "No-WebGL CSS fallback",
+      "pass": true
+    },
+    {
+      "name": "Reduced transparency uses solid surface and hides optics",
+      "pass": true
+    },
+    {
+      "name": "Increased contrast adds boundary",
+      "pass": true
+    },
+    {
+      "name": "Down scroll compacts to actual 156px width",
+      "pass": true
+    },
+    {
+      "name": "Micro scroll does not toggle",
+      "pass": true
+    },
+    {
+      "name": "Reverse scroll expands",
+      "pass": true
+    },
+    {
+      "name": "Keyboard focus expands and lands on visible selection",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion snaps with no spring",
+      "pass": true
+    },
+    {
+      "name": "Final content clears navigation by at least 24px",
+      "pass": true
+    },
+    {
+      "name": "Bottom scroll-edge fades out",
+      "pass": true
+    },
+    {
+      "name": "Disabling restores expanded static width",
+      "pass": true
+    },
+    {
+      "name": "Nested scroll source also refreshes glass texture",
+      "pass": true
+    },
+    {
+      "name": "Nested source reverse expands",
+      "pass": true
+    },
+    {
+      "name": "Tactile repeated pointer confirms correct state",
+      "pass": true
+    },
+    {
+      "name": "Segmented keyboard selection and sliding index",
+      "pass": true
+    },
+    {
+      "name": "Week calendar selection retains shared thumb",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 393",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 430",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "shapes no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 393",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 430",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "color no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 393",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 430",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "scroll no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 320",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 375",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 393",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 430",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "regression no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Landscape no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "color 200% text no overflow",
+      "pass": true
+    },
+    {
+      "name": "scroll 200% text no overflow",
+      "pass": true
+    },
+    {
+      "name": "regression 200% text no overflow",
+      "pass": true
+    }
+  ],
+  "passed": 65,
+  "failed": 0
+}

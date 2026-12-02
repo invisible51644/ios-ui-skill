@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>连续曲率验证</title><link rel="stylesheet" href="test.css"><main><a href="index.html">组件验证</a><h1>连续曲率与同心轮廓</h1><div class="test-tools"><button data-test-theme>切换深浅色</button><button id="resize">改变组件比例</button></div><div class="grid"><div class="fixture"><div class="shape-demo" style="border-radius:32px">CSS 圆弧 · 32</div><p>普通圆角</p></div><div class="fixture"><div id="curve" class="shape-demo">连续曲率 · 自适应</div><p>n = 2.5，共享路径</p></div><div class="fixture"><div id="outer" class="shape-parent"><div id="inner" class="shape-child">法线内偏移 10px</div></div><p>检查角部和直边间距</p></div><div class="fixture ios-shape-shell"><button id="hit" class="shape-hit">点击有效轮廓</button><p id="hit-count">0 次</p></div></div><pre class="test-result"></pre></main><script src="../references/assets/ios-shapes.js"></script><script src="test-common.js"></script><script>
+const curve=IOSShapes.bind(document.querySelector('#curve'),{role:'surface'});
+const outer=IOSShapes.bind(document.querySelector('#outer'),{radius:38});
+IOSShapes.bind(document.querySelector('#inner'),{insetOf:document.querySelector('#outer'),inset:10});
+IOSShapes.bind(document.querySelector('#hit'),{radius:40});
+let count=0;document.querySelector('#hit').onclick=()=>document.querySelector('#hit-count').textContent=(++count)+' 次';
+document.querySelector('#resize').onclick=()=>{const el=document.querySelector('#curve');el.style.height=el.offsetHeight===160?'90px':'160px';};
+check('Boundary field matches contour',curve.geometry.points.every(p=>Math.abs(curve.geometry.field(...p).distance)<0.001));
+check('Nested normal offset',IOSShapes.get(document.querySelector('#inner')).points.every((p,i)=>Math.abs(Math.hypot(p[0]+10-outer.geometry.points[i][0],p[1]+10-outer.geometry.points[i][1])-10)<0.001));
+</script></html>

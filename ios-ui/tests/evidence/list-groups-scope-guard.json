@@ -1,0 +1,48 @@
+{
+  "comparison": "v3.2 delivered source before grouped-list refinement",
+  "changedExistingFiles": [
+    "CHANGELOG.md",
+    "VALIDATION.md",
+    "SKILL.md",
+    "UPGRADE.md",
+    "references/shapes.md",
+    "references/composition-and-lists.md",
+    "tests/index.html",
+    "tests/run-math.mjs",
+    "scripts/validate.py",
+    "tests/evidence/index.html",
+    "tests/evidence/math-results.txt",
+    "references/assets/ios-shapes.js",
+    "references/assets/ios-ui-kit.css",
+    "references/assets/README.md"
+  ],
+  "unchangedExistingFileCount": 63,
+  "existingGeometryFunctionsUnchanged": true,
+  "stylesheetChangesLimitedToGroupedLists": true,
+  "protected": {
+    "references/liquid-glass.js": {
+      "unchanged": true,
+      "sha256": "a55a7f6bcce3c74928996184463c6d26c14156b981c3a46757fd453d854c7b55"
+    },
+    "references/assets/ios-ui-kit.js": {
+      "unchanged": true,
+      "sha256": "eca671506faebc25b2f5c0b5679981e0d1075544618d0ecc20e2ba041d9340f9"
+    },
+    "references/assets/ios-scroll-chrome.js": {
+      "unchanged": true,
+      "sha256": "17db851ebe8b0b781e23ef595387a4009c6678c01599322a08ecf99cf2e58233"
+    },
+    "references/assets/ios-glass-readability.js": {
+      "unchanged": true,
+      "sha256": "aa658db0d2297772c8891982dc2e13f202f970922eb3da53856ee28b59dd188d"
+    },
+    "references/color-and-typography.md": {
+      "unchanged": true,
+      "sha256": "b8b6bc6151ea873534cf68fcfa77eddefcf53d33aec33bedafb69af377440547"
+    },
+    "references/materials.md": {
+      "unchanged": true,
+      "sha256": "daee6b6ed5b297d225ed48d8f1639503cd74c2e2b1a41e5f45093f7f72efd37f"
+    }
+  }
+}

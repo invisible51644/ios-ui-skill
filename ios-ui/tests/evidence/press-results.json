@@ -1,0 +1,928 @@
+{
+  "generatedAt": "2026-12-02T04:39:21.413Z",
+  "browser": "Chrome/156.0.8078.73 (CDP Headless Chromium, SwiftShader WebGL)",
+  "viewport": [
+    393,
+    852
+  ],
+  "method": "CDP Input.dispatchMouseEvent / dispatchTouchEvent / dispatchKeyEvent against tests/press-feedback.html; simulated pointers in desktop Chromium, not physical iPhone Safari touch",
+  "checks": [
+    {
+      "name": "Liquid switch mounts real WebGL glass",
+      "pass": true
+    },
+    {
+      "name": "Row press fill engages immediately",
+      "pass": true
+    },
+    {
+      "name": "Row never scales while pressed",
+      "pass": true
+    },
+    {
+      "name": "Row press persists while held",
+      "pass": true
+    },
+    {
+      "name": "Row release commits exactly once",
+      "pass": true
+    },
+    {
+      "name": "Row slide-out cancels press visual",
+      "pass": true
+    },
+    {
+      "name": "Row slide-back re-engages press",
+      "pass": true
+    },
+    {
+      "name": "Row release outside fires no click",
+      "pass": true
+    },
+    {
+      "name": "Row vertical scroll cancels press",
+      "pass": true
+    },
+    {
+      "name": "Row scroll-cancel fires no click",
+      "pass": true
+    },
+    {
+      "name": "Row rapid clicks fire once each, no stuck state",
+      "pass": true
+    },
+    {
+      "name": "Prominent button changes fill on press, no scale",
+      "pass": true,
+      "detail": {
+        "bg": "rgb(0, 95, 196)",
+        "transform": "none",
+        "pressed": true
+      }
+    },
+    {
+      "name": "Button release commits once and fill restores",
+      "pass": true
+    },
+    {
+      "name": "Soft button deepens fill on press",
+      "pass": true
+    },
+    {
+      "name": "Segmented press is transient, selection unmoved",
+      "pass": true
+    },
+    {
+      "name": "Segmented release commits selection once",
+      "pass": true
+    },
+    {
+      "name": "Pressing selected segment deepens thumb only",
+      "pass": true
+    },
+    {
+      "name": "Week day press precedes selection change",
+      "pass": true
+    },
+    {
+      "name": "Week day release selects the day",
+      "pass": true
+    },
+    {
+      "name": "Switch tap presents full glass morph despite fast release",
+      "pass": true,
+      "detail": {
+        "maxMorph": 1
+      }
+    },
+    {
+      "name": "Switch tap toggles on with one change event",
+      "pass": true
+    },
+    {
+      "name": "Switch settles back to solid knob at idle",
+      "pass": true
+    },
+    {
+      "name": "Switch hold keeps glass expanded beyond track height",
+      "pass": true,
+      "detail": {
+        "st": {
+          "phase": "pressed",
+          "x": 0,
+          "velocity": 0,
+          "morph": 1,
+          "value": false,
+          "material": "webgl"
+        },
+        "glassBox": {
+          "h": 37,
+          "w": 42
+        }
+      }
+    },
+    {
+      "name": "Switch hold release still toggles once",
+      "pass": true
+    },
+    {
+      "name": "Switch drag tracks pointer continuously with live track color",
+      "pass": true,
+      "detail": {
+        "st": {
+          "phase": "dragging",
+          "x": 8,
+          "velocity": 127.5917065391697,
+          "morph": 0.9751520791511615,
+          "value": false,
+          "material": "webgl"
+        },
+        "midTrack": "rgba(93, 152, 112, 0.545)",
+        "offTrack": "rgba(120, 120, 128, 0.24)"
+      }
+    },
+    {
+      "name": "Switch drag released before midpoint returns off, no change",
+      "pass": true
+    },
+    {
+      "name": "Switch flick settles on by velocity projection",
+      "pass": true
+    },
+    {
+      "name": "Switch reverse drag returns off",
+      "pass": true
+    },
+    {
+      "name": "Switch pointercancel restores original state, no change",
+      "pass": true
+    },
+    {
+      "name": "Switch mid-settle re-grab reverses to off",
+      "pass": true
+    },
+    {
+      "name": "Switch rapid toggles end consistent with no stuck morph",
+      "pass": true,
+      "detail": {
+        "st": {
+          "phase": "idle",
+          "x": 0,
+          "velocity": 0,
+          "morph": 0,
+          "value": false,
+          "material": "webgl"
+        },
+        "changes": 6
+      }
+    },
+    {
+      "name": "Switch Space press raises glass morph",
+      "pass": true
+    },
+    {
+      "name": "Switch Space release toggles on",
+      "pass": true
+    },
+    {
+      "name": "Switch ArrowLeft turns off",
+      "pass": true
+    },
+    {
+      "name": "Glass orb container itself expands and brightens inside",
+      "pass": true,
+      "detail": {
+        "orbBase": {
+          "x": 177,
+          "y": 426.46875,
+          "left": 155,
+          "top": 404.46875,
+          "width": 44,
+          "height": 44
+        },
+        "orbHeld": {
+          "w": 47.296875,
+          "glow": 0.38,
+          "frames": 128,
+          "active": "active"
+        }
+      }
+    },
+    {
+      "name": "Glass orb refraction re-renders during expansion",
+      "pass": true,
+      "detail": {
+        "orbFrames0": 123,
+        "frames": 128
+      }
+    },
+    {
+      "name": "Glass orb holds expanded state while pressed",
+      "pass": true
+    },
+    {
+      "name": "Glass orb elastically returns to rest size",
+      "pass": true,
+      "detail": {
+        "orbRest": 44,
+        "minExpand": -0.119542708800039
+      }
+    },
+    {
+      "name": "Glass pill geometry grows with shared shape field",
+      "pass": true
+    },
+    {
+      "name": "Glass pill geometry returns to rest",
+      "pass": true
+    },
+    {
+      "name": "Tab press activates locally, bar does not expand",
+      "pass": true
+    },
+    {
+      "name": "Tab release selects tab",
+      "pass": true
+    },
+    {
+      "name": "Content card uses full continuous radius, not capsule or legacy small radius",
+      "pass": true,
+      "detail": {
+        "largeKind": "continuous",
+        "largeRadius": 34,
+        "largeH": 264,
+        "innerRadius": 25.080000000000002,
+        "clip": "path(\"M 287 0 L 288.751 0.0082 L 290.049 0.0328 L 291.215 0.0737 L 292.303 0.131 L 293.335 0.2047 L 294.323 0.2947 L 295.276 0.401 L 296.198 0.5237 L 297.092 0.6625 L 297.963 0.8176 L 298.812 0.9889 L 299.64 1.1764 L 300.448 1.3799 L 301.239 1.5995 L 302.011 1.8351 L 302.767 2.0867 L 303.506 2.3542 L 304.229 2.6376 L 304.937 2.9367 L 305.629 3.2516 L 306.306 3.5821 L 306.967 3.9282 L 307.614 4.2899 L 308.246 4.667 L 308.863 5.0596 L 309.465 5.4674 L 310.052 5.8905 L 310.625 6.3288 L 311.182 6.7823 L 311.726 7.2508 L 312.254 7.7343 L 312.767 8.2328 L 313.266 8.7462 L 313.749 9.2744 L 314.218 9.8175 L 314.671 10.3753 L 315.109 10.9479 L 315.533 11.5353 L 315.94 12.1374 L 316.333 12.7543 L 316.71 13.3861 L 317.072 14.0327 L 317.418 14.6943 L 317.748 15.3711 L 318.063 16.063 L 318.362 16.7705 L 318.646 17.4937 L 318.913 18.2329 L 319.165 18.9887 L 319.401 19.7613 L 319.62 20.5516 L 319.824 21.3603 L 320.011 22.1883 L 320.182 23.0368 L 320.337 23.9076 L 320.476 24.8025 L 320.599 25.7244 L 320.705 26.6769 L 320.795 27.6652 L 320.869 28.697 L 320.926 29.7848 L 320.967 30.9513 L 320.992 32.2486 L 321 34 L 321 230 L 320.992 231.751 L 320.967 233.049 L 320.926 234.215 L 320.869 235.303 L 320.795 236.335 L 320.705 237.323 L 320.599 238.276 L 320.476 239.197 L 320.337 240.092 L 320.182 240.963 L 320.011 241.812 L 319.824 242.64 L 319.62 243.448 L 319.401 244.239 L 319.165 245.011 L 318.913 245.767 L 318.646 246.506 L 318.362 247.23 L 318.063 247.937 L 317.748 248.629 L 317.418 249.306 L 317.072 249.967 L 316.71 250.614 L 316.333 251.246 L 315.94 251.863 L 315.533 252.465 L 315.109 253.052 L 314.671 253.625 L 314.218 254.182 L 313.749 254.726 L 313.266 255.254 L 312.767 255.767 L 312.254 256.266 L 311.726 256.749 L 311.182 257.218 L 310.625 257.671 L 310.052 258.109 L 309.465 258.533 L 308.863 258.94 L 308.246 259.333 L 307.614 259.71 L 306.967 260.072 L 306.306 260.418 L 305.629 260.748 L 304.937 261.063 L 304.229 261.362 L 303.506 261.646 L 302.767 261.913 L 302.011 262.165 L 301.239 262.401 L 300.448 262.62 L 299.64 262.824 L 298.812 263.011 L 297.963 263.182 L 297.092 263.337 L 296.198 263.476 L 295.276 263.599 L 294.323 263.705 L 293.335 263.795 L 292.303 263.869 L 291.215 263.926 L 290.049 263.967 L 288.751 263.992 L 287 264 L 34 264 L 32.2486 263.992 L 30.9513 263.967 L 29.7848 263.926 L 28.697 263.869 L 27.6652 263.795 L 26.6769 263.705 L 25.7244 263.599 L 24.8025 263.476 L 23.9076 263.337 L 23.0368 263.182 L 22.1883 263.011 L 21.3603 262.824 L 20.5516 262.62 L 19.7613 262.401 L 18.9887 262.165 L 18.2329 261.913 L 17.4937 261.646 L 16.7705 261.362 L 16.063 261.063 L 15.3711 260.748 L 14.6943 260.418 L 14.0327 260.072 L 13.3861 259.71 L 12.7543 259.333 L 12.1374 258.94 L 11.5353 258.533 L 10.9479 258.109 L 10.3753 257.671 L 9.8175 257.218 L 9.2744 256.749 L 8.7462 256.266 L 8.2328 255.767 L 7.7343 255.254 L 7.2508 254.726 L 6.7823 254.182 L 6.3288 253.625 L 5.8905 253.052 L 5.4674 252.465 L 5.0596 251.863 L 4.667 251.246 L 4.2899 250.614 L 3.9282 249.967 L 3.5821 249.306 L 3.2516 248.629 L 2.9367 247.937 L 2.6376 247.23 L 2.3542 246.506 L 2.0867 245.767 L 1.8351 245.011 L 1.5995 244.239 L 1.3799 243.448 L 1.1764 242.64 L 0.9889 241.812 L 0.8176 240.963 L 0.6625 240.092 L 0.5237 239.197 L 0.401 238.276 L 0.2947 237.323 L 0.2047 236.335 L 0.131 235.303 L 0.0737 234.215 L 0.0328 233.049 L 0.0082 231.751 L 0 230 L 0 34 L 0.0082 32.2486 L 0.0328 30.9513 L 0.0737 29.7848 L 0.131 28.697 L 0.2047 27.6652 L 0.2947 26.6769 L 0.401 25.7244 L 0.5237 24.8025 L 0.6625 23.9076 L 0.8176 23.0368 L 0.9889 22.1883 L 1.1764 21.3603 L 1.3799 20.5516 L 1.5995 19.7613 L 1.8351 18.9887 L 2.0867 18.2329 L 2.3542 17.4937 L 2.6376 16.7705 L 2.9367 16.063 L 3.2516 15.3711 L 3.5821 14.6943 L 3.9282 14.0327 L 4.2899 13.3861 L 4.667 12.7543 L 5.0596 12.1374 L 5.4674 11.5353 L 5.8905 10.9479 L 6.3288 10.3753 L 6.7823 9.8175 L 7.2508 9.2744 L 7.7343 8.7462 L 8.2328 8.2328 L 8.7462 7.7343 L 9.2744 7.2508 L 9.8175 6.7823 L 10.3753 6.3288 L 10.9479 5.8905 L 11.5353 5.4674 L 12.1374 5.0596 L 12.7543 4.667 L 13.3861 4.2899 L 14.0327 3.9282 L 14.6943 3.5821 L 15.3711 3.2516 L 16.063 2.9367 L 16.7705 2.6376 L 17.4937 2.3542 L 18.2329 2.0867 L 18.9887 1.8351 L 19.7613 1.5995 L 20.5516 1.3799 L 21.3603 1.1764 L 22.1883 0.9889 L 23.0368 0.8176 L 23.9076 0.6625 L 24.8025 0.5237 L 25.7244 0.401 L 26.6769 0.2947 L 27.6652 0.2047 L 28.697 0.131 L 29.7848 0.0737 L 30.9513 0.0328 L 32.2486 0.0082 L 34 0 Z\")",
+        "widths": [
+          72.75,
+          72.75,
+          72.75,
+          72.75
+        ],
+        "heights": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "chipWidths": [
+          50,
+          102,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Nested card curvature converges below parent",
+      "pass": true,
+      "detail": {
+        "largeKind": "continuous",
+        "largeRadius": 34,
+        "largeH": 264,
+        "innerRadius": 25.080000000000002,
+        "clip": "path(\"M 287 0 L 288.751 0.0082 L 290.049 0.0328 L 291.215 0.0737 L 292.303 0.131 L 293.335 0.2047 L 294.323 0.2947 L 295.276 0.401 L 296.198 0.5237 L 297.092 0.6625 L 297.963 0.8176 L 298.812 0.9889 L 299.64 1.1764 L 300.448 1.3799 L 301.239 1.5995 L 302.011 1.8351 L 302.767 2.0867 L 303.506 2.3542 L 304.229 2.6376 L 304.937 2.9367 L 305.629 3.2516 L 306.306 3.5821 L 306.967 3.9282 L 307.614 4.2899 L 308.246 4.667 L 308.863 5.0596 L 309.465 5.4674 L 310.052 5.8905 L 310.625 6.3288 L 311.182 6.7823 L 311.726 7.2508 L 312.254 7.7343 L 312.767 8.2328 L 313.266 8.7462 L 313.749 9.2744 L 314.218 9.8175 L 314.671 10.3753 L 315.109 10.9479 L 315.533 11.5353 L 315.94 12.1374 L 316.333 12.7543 L 316.71 13.3861 L 317.072 14.0327 L 317.418 14.6943 L 317.748 15.3711 L 318.063 16.063 L 318.362 16.7705 L 318.646 17.4937 L 318.913 18.2329 L 319.165 18.9887 L 319.401 19.7613 L 319.62 20.5516 L 319.824 21.3603 L 320.011 22.1883 L 320.182 23.0368 L 320.337 23.9076 L 320.476 24.8025 L 320.599 25.7244 L 320.705 26.6769 L 320.795 27.6652 L 320.869 28.697 L 320.926 29.7848 L 320.967 30.9513 L 320.992 32.2486 L 321 34 L 321 230 L 320.992 231.751 L 320.967 233.049 L 320.926 234.215 L 320.869 235.303 L 320.795 236.335 L 320.705 237.323 L 320.599 238.276 L 320.476 239.197 L 320.337 240.092 L 320.182 240.963 L 320.011 241.812 L 319.824 242.64 L 319.62 243.448 L 319.401 244.239 L 319.165 245.011 L 318.913 245.767 L 318.646 246.506 L 318.362 247.23 L 318.063 247.937 L 317.748 248.629 L 317.418 249.306 L 317.072 249.967 L 316.71 250.614 L 316.333 251.246 L 315.94 251.863 L 315.533 252.465 L 315.109 253.052 L 314.671 253.625 L 314.218 254.182 L 313.749 254.726 L 313.266 255.254 L 312.767 255.767 L 312.254 256.266 L 311.726 256.749 L 311.182 257.218 L 310.625 257.671 L 310.052 258.109 L 309.465 258.533 L 308.863 258.94 L 308.246 259.333 L 307.614 259.71 L 306.967 260.072 L 306.306 260.418 L 305.629 260.748 L 304.937 261.063 L 304.229 261.362 L 303.506 261.646 L 302.767 261.913 L 302.011 262.165 L 301.239 262.401 L 300.448 262.62 L 299.64 262.824 L 298.812 263.011 L 297.963 263.182 L 297.092 263.337 L 296.198 263.476 L 295.276 263.599 L 294.323 263.705 L 293.335 263.795 L 292.303 263.869 L 291.215 263.926 L 290.049 263.967 L 288.751 263.992 L 287 264 L 34 264 L 32.2486 263.992 L 30.9513 263.967 L 29.7848 263.926 L 28.697 263.869 L 27.6652 263.795 L 26.6769 263.705 L 25.7244 263.599 L 24.8025 263.476 L 23.9076 263.337 L 23.0368 263.182 L 22.1883 263.011 L 21.3603 262.824 L 20.5516 262.62 L 19.7613 262.401 L 18.9887 262.165 L 18.2329 261.913 L 17.4937 261.646 L 16.7705 261.362 L 16.063 261.063 L 15.3711 260.748 L 14.6943 260.418 L 14.0327 260.072 L 13.3861 259.71 L 12.7543 259.333 L 12.1374 258.94 L 11.5353 258.533 L 10.9479 258.109 L 10.3753 257.671 L 9.8175 257.218 L 9.2744 256.749 L 8.7462 256.266 L 8.2328 255.767 L 7.7343 255.254 L 7.2508 254.726 L 6.7823 254.182 L 6.3288 253.625 L 5.8905 253.052 L 5.4674 252.465 L 5.0596 251.863 L 4.667 251.246 L 4.2899 250.614 L 3.9282 249.967 L 3.5821 249.306 L 3.2516 248.629 L 2.9367 247.937 L 2.6376 247.23 L 2.3542 246.506 L 2.0867 245.767 L 1.8351 245.011 L 1.5995 244.239 L 1.3799 243.448 L 1.1764 242.64 L 0.9889 241.812 L 0.8176 240.963 L 0.6625 240.092 L 0.5237 239.197 L 0.401 238.276 L 0.2947 237.323 L 0.2047 236.335 L 0.131 235.303 L 0.0737 234.215 L 0.0328 233.049 L 0.0082 231.751 L 0 230 L 0 34 L 0.0082 32.2486 L 0.0328 30.9513 L 0.0737 29.7848 L 0.131 28.697 L 0.2047 27.6652 L 0.2947 26.6769 L 0.401 25.7244 L 0.5237 24.8025 L 0.6625 23.9076 L 0.8176 23.0368 L 0.9889 22.1883 L 1.1764 21.3603 L 1.3799 20.5516 L 1.5995 19.7613 L 1.8351 18.9887 L 2.0867 18.2329 L 2.3542 17.4937 L 2.6376 16.7705 L 2.9367 16.063 L 3.2516 15.3711 L 3.5821 14.6943 L 3.9282 14.0327 L 4.2899 13.3861 L 4.667 12.7543 L 5.0596 12.1374 L 5.4674 11.5353 L 5.8905 10.9479 L 6.3288 10.3753 L 6.7823 9.8175 L 7.2508 9.2744 L 7.7343 8.7462 L 8.2328 8.2328 L 8.7462 7.7343 L 9.2744 7.2508 L 9.8175 6.7823 L 10.3753 6.3288 L 10.9479 5.8905 L 11.5353 5.4674 L 12.1374 5.0596 L 12.7543 4.667 L 13.3861 4.2899 L 14.0327 3.9282 L 14.6943 3.5821 L 15.3711 3.2516 L 16.063 2.9367 L 16.7705 2.6376 L 17.4937 2.3542 L 18.2329 2.0867 L 18.9887 1.8351 L 19.7613 1.5995 L 20.5516 1.3799 L 21.3603 1.1764 L 22.1883 0.9889 L 23.0368 0.8176 L 23.9076 0.6625 L 24.8025 0.5237 L 25.7244 0.401 L 26.6769 0.2947 L 27.6652 0.2047 L 28.697 0.131 L 29.7848 0.0737 L 30.9513 0.0328 L 32.2486 0.0082 L 34 0 Z\")",
+        "widths": [
+          72.75,
+          72.75,
+          72.75,
+          72.75
+        ],
+        "heights": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "chipWidths": [
+          50,
+          102,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Parallel actions are equal width and height",
+      "pass": true,
+      "detail": {
+        "largeKind": "continuous",
+        "largeRadius": 34,
+        "largeH": 264,
+        "innerRadius": 25.080000000000002,
+        "clip": "path(\"M 287 0 L 288.751 0.0082 L 290.049 0.0328 L 291.215 0.0737 L 292.303 0.131 L 293.335 0.2047 L 294.323 0.2947 L 295.276 0.401 L 296.198 0.5237 L 297.092 0.6625 L 297.963 0.8176 L 298.812 0.9889 L 299.64 1.1764 L 300.448 1.3799 L 301.239 1.5995 L 302.011 1.8351 L 302.767 2.0867 L 303.506 2.3542 L 304.229 2.6376 L 304.937 2.9367 L 305.629 3.2516 L 306.306 3.5821 L 306.967 3.9282 L 307.614 4.2899 L 308.246 4.667 L 308.863 5.0596 L 309.465 5.4674 L 310.052 5.8905 L 310.625 6.3288 L 311.182 6.7823 L 311.726 7.2508 L 312.254 7.7343 L 312.767 8.2328 L 313.266 8.7462 L 313.749 9.2744 L 314.218 9.8175 L 314.671 10.3753 L 315.109 10.9479 L 315.533 11.5353 L 315.94 12.1374 L 316.333 12.7543 L 316.71 13.3861 L 317.072 14.0327 L 317.418 14.6943 L 317.748 15.3711 L 318.063 16.063 L 318.362 16.7705 L 318.646 17.4937 L 318.913 18.2329 L 319.165 18.9887 L 319.401 19.7613 L 319.62 20.5516 L 319.824 21.3603 L 320.011 22.1883 L 320.182 23.0368 L 320.337 23.9076 L 320.476 24.8025 L 320.599 25.7244 L 320.705 26.6769 L 320.795 27.6652 L 320.869 28.697 L 320.926 29.7848 L 320.967 30.9513 L 320.992 32.2486 L 321 34 L 321 230 L 320.992 231.751 L 320.967 233.049 L 320.926 234.215 L 320.869 235.303 L 320.795 236.335 L 320.705 237.323 L 320.599 238.276 L 320.476 239.197 L 320.337 240.092 L 320.182 240.963 L 320.011 241.812 L 319.824 242.64 L 319.62 243.448 L 319.401 244.239 L 319.165 245.011 L 318.913 245.767 L 318.646 246.506 L 318.362 247.23 L 318.063 247.937 L 317.748 248.629 L 317.418 249.306 L 317.072 249.967 L 316.71 250.614 L 316.333 251.246 L 315.94 251.863 L 315.533 252.465 L 315.109 253.052 L 314.671 253.625 L 314.218 254.182 L 313.749 254.726 L 313.266 255.254 L 312.767 255.767 L 312.254 256.266 L 311.726 256.749 L 311.182 257.218 L 310.625 257.671 L 310.052 258.109 L 309.465 258.533 L 308.863 258.94 L 308.246 259.333 L 307.614 259.71 L 306.967 260.072 L 306.306 260.418 L 305.629 260.748 L 304.937 261.063 L 304.229 261.362 L 303.506 261.646 L 302.767 261.913 L 302.011 262.165 L 301.239 262.401 L 300.448 262.62 L 299.64 262.824 L 298.812 263.011 L 297.963 263.182 L 297.092 263.337 L 296.198 263.476 L 295.276 263.599 L 294.323 263.705 L 293.335 263.795 L 292.303 263.869 L 291.215 263.926 L 290.049 263.967 L 288.751 263.992 L 287 264 L 34 264 L 32.2486 263.992 L 30.9513 263.967 L 29.7848 263.926 L 28.697 263.869 L 27.6652 263.795 L 26.6769 263.705 L 25.7244 263.599 L 24.8025 263.476 L 23.9076 263.337 L 23.0368 263.182 L 22.1883 263.011 L 21.3603 262.824 L 20.5516 262.62 L 19.7613 262.401 L 18.9887 262.165 L 18.2329 261.913 L 17.4937 261.646 L 16.7705 261.362 L 16.063 261.063 L 15.3711 260.748 L 14.6943 260.418 L 14.0327 260.072 L 13.3861 259.71 L 12.7543 259.333 L 12.1374 258.94 L 11.5353 258.533 L 10.9479 258.109 L 10.3753 257.671 L 9.8175 257.218 L 9.2744 256.749 L 8.7462 256.266 L 8.2328 255.767 L 7.7343 255.254 L 7.2508 254.726 L 6.7823 254.182 L 6.3288 253.625 L 5.8905 253.052 L 5.4674 252.465 L 5.0596 251.863 L 4.667 251.246 L 4.2899 250.614 L 3.9282 249.967 L 3.5821 249.306 L 3.2516 248.629 L 2.9367 247.937 L 2.6376 247.23 L 2.3542 246.506 L 2.0867 245.767 L 1.8351 245.011 L 1.5995 244.239 L 1.3799 243.448 L 1.1764 242.64 L 0.9889 241.812 L 0.8176 240.963 L 0.6625 240.092 L 0.5237 239.197 L 0.401 238.276 L 0.2947 237.323 L 0.2047 236.335 L 0.131 235.303 L 0.0737 234.215 L 0.0328 233.049 L 0.0082 231.751 L 0 230 L 0 34 L 0.0082 32.2486 L 0.0328 30.9513 L 0.0737 29.7848 L 0.131 28.697 L 0.2047 27.6652 L 0.2947 26.6769 L 0.401 25.7244 L 0.5237 24.8025 L 0.6625 23.9076 L 0.8176 23.0368 L 0.9889 22.1883 L 1.1764 21.3603 L 1.3799 20.5516 L 1.5995 19.7613 L 1.8351 18.9887 L 2.0867 18.2329 L 2.3542 17.4937 L 2.6376 16.7705 L 2.9367 16.063 L 3.2516 15.3711 L 3.5821 14.6943 L 3.9282 14.0327 L 4.2899 13.3861 L 4.667 12.7543 L 5.0596 12.1374 L 5.4674 11.5353 L 5.8905 10.9479 L 6.3288 10.3753 L 6.7823 9.8175 L 7.2508 9.2744 L 7.7343 8.7462 L 8.2328 8.2328 L 8.7462 7.7343 L 9.2744 7.2508 L 9.8175 6.7823 L 10.3753 6.3288 L 10.9479 5.8905 L 11.5353 5.4674 L 12.1374 5.0596 L 12.7543 4.667 L 13.3861 4.2899 L 14.0327 3.9282 L 14.6943 3.5821 L 15.3711 3.2516 L 16.063 2.9367 L 16.7705 2.6376 L 17.4937 2.3542 L 18.2329 2.0867 L 18.9887 1.8351 L 19.7613 1.5995 L 20.5516 1.3799 L 21.3603 1.1764 L 22.1883 0.9889 L 23.0368 0.8176 L 23.9076 0.6625 L 24.8025 0.5237 L 25.7244 0.401 L 26.6769 0.2947 L 27.6652 0.2047 L 28.697 0.131 L 29.7848 0.0737 L 30.9513 0.0328 L 32.2486 0.0082 L 34 0 Z\")",
+        "widths": [
+          72.75,
+          72.75,
+          72.75,
+          72.75
+        ],
+        "heights": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "chipWidths": [
+          50,
+          102,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Chips keep content-width exception",
+      "pass": true,
+      "detail": {
+        "largeKind": "continuous",
+        "largeRadius": 34,
+        "largeH": 264,
+        "innerRadius": 25.080000000000002,
+        "clip": "path(\"M 287 0 L 288.751 0.0082 L 290.049 0.0328 L 291.215 0.0737 L 292.303 0.131 L 293.335 0.2047 L 294.323 0.2947 L 295.276 0.401 L 296.198 0.5237 L 297.092 0.6625 L 297.963 0.8176 L 298.812 0.9889 L 299.64 1.1764 L 300.448 1.3799 L 301.239 1.5995 L 302.011 1.8351 L 302.767 2.0867 L 303.506 2.3542 L 304.229 2.6376 L 304.937 2.9367 L 305.629 3.2516 L 306.306 3.5821 L 306.967 3.9282 L 307.614 4.2899 L 308.246 4.667 L 308.863 5.0596 L 309.465 5.4674 L 310.052 5.8905 L 310.625 6.3288 L 311.182 6.7823 L 311.726 7.2508 L 312.254 7.7343 L 312.767 8.2328 L 313.266 8.7462 L 313.749 9.2744 L 314.218 9.8175 L 314.671 10.3753 L 315.109 10.9479 L 315.533 11.5353 L 315.94 12.1374 L 316.333 12.7543 L 316.71 13.3861 L 317.072 14.0327 L 317.418 14.6943 L 317.748 15.3711 L 318.063 16.063 L 318.362 16.7705 L 318.646 17.4937 L 318.913 18.2329 L 319.165 18.9887 L 319.401 19.7613 L 319.62 20.5516 L 319.824 21.3603 L 320.011 22.1883 L 320.182 23.0368 L 320.337 23.9076 L 320.476 24.8025 L 320.599 25.7244 L 320.705 26.6769 L 320.795 27.6652 L 320.869 28.697 L 320.926 29.7848 L 320.967 30.9513 L 320.992 32.2486 L 321 34 L 321 230 L 320.992 231.751 L 320.967 233.049 L 320.926 234.215 L 320.869 235.303 L 320.795 236.335 L 320.705 237.323 L 320.599 238.276 L 320.476 239.197 L 320.337 240.092 L 320.182 240.963 L 320.011 241.812 L 319.824 242.64 L 319.62 243.448 L 319.401 244.239 L 319.165 245.011 L 318.913 245.767 L 318.646 246.506 L 318.362 247.23 L 318.063 247.937 L 317.748 248.629 L 317.418 249.306 L 317.072 249.967 L 316.71 250.614 L 316.333 251.246 L 315.94 251.863 L 315.533 252.465 L 315.109 253.052 L 314.671 253.625 L 314.218 254.182 L 313.749 254.726 L 313.266 255.254 L 312.767 255.767 L 312.254 256.266 L 311.726 256.749 L 311.182 257.218 L 310.625 257.671 L 310.052 258.109 L 309.465 258.533 L 308.863 258.94 L 308.246 259.333 L 307.614 259.71 L 306.967 260.072 L 306.306 260.418 L 305.629 260.748 L 304.937 261.063 L 304.229 261.362 L 303.506 261.646 L 302.767 261.913 L 302.011 262.165 L 301.239 262.401 L 300.448 262.62 L 299.64 262.824 L 298.812 263.011 L 297.963 263.182 L 297.092 263.337 L 296.198 263.476 L 295.276 263.599 L 294.323 263.705 L 293.335 263.795 L 292.303 263.869 L 291.215 263.926 L 290.049 263.967 L 288.751 263.992 L 287 264 L 34 264 L 32.2486 263.992 L 30.9513 263.967 L 29.7848 263.926 L 28.697 263.869 L 27.6652 263.795 L 26.6769 263.705 L 25.7244 263.599 L 24.8025 263.476 L 23.9076 263.337 L 23.0368 263.182 L 22.1883 263.011 L 21.3603 262.824 L 20.5516 262.62 L 19.7613 262.401 L 18.9887 262.165 L 18.2329 261.913 L 17.4937 261.646 L 16.7705 261.362 L 16.063 261.063 L 15.3711 260.748 L 14.6943 260.418 L 14.0327 260.072 L 13.3861 259.71 L 12.7543 259.333 L 12.1374 258.94 L 11.5353 258.533 L 10.9479 258.109 L 10.3753 257.671 L 9.8175 257.218 L 9.2744 256.749 L 8.7462 256.266 L 8.2328 255.767 L 7.7343 255.254 L 7.2508 254.726 L 6.7823 254.182 L 6.3288 253.625 L 5.8905 253.052 L 5.4674 252.465 L 5.0596 251.863 L 4.667 251.246 L 4.2899 250.614 L 3.9282 249.967 L 3.5821 249.306 L 3.2516 248.629 L 2.9367 247.937 L 2.6376 247.23 L 2.3542 246.506 L 2.0867 245.767 L 1.8351 245.011 L 1.5995 244.239 L 1.3799 243.448 L 1.1764 242.64 L 0.9889 241.812 L 0.8176 240.963 L 0.6625 240.092 L 0.5237 239.197 L 0.401 238.276 L 0.2947 237.323 L 0.2047 236.335 L 0.131 235.303 L 0.0737 234.215 L 0.0328 233.049 L 0.0082 231.751 L 0 230 L 0 34 L 0.0082 32.2486 L 0.0328 30.9513 L 0.0737 29.7848 L 0.131 28.697 L 0.2047 27.6652 L 0.2947 26.6769 L 0.401 25.7244 L 0.5237 24.8025 L 0.6625 23.9076 L 0.8176 23.0368 L 0.9889 22.1883 L 1.1764 21.3603 L 1.3799 20.5516 L 1.5995 19.7613 L 1.8351 18.9887 L 2.0867 18.2329 L 2.3542 17.4937 L 2.6376 16.7705 L 2.9367 16.063 L 3.2516 15.3711 L 3.5821 14.6943 L 3.9282 14.0327 L 4.2899 13.3861 L 4.667 12.7543 L 5.0596 12.1374 L 5.4674 11.5353 L 5.8905 10.9479 L 6.3288 10.3753 L 6.7823 9.8175 L 7.2508 9.2744 L 7.7343 8.7462 L 8.2328 8.2328 L 8.7462 7.7343 L 9.2744 7.2508 L 9.8175 6.7823 L 10.3753 6.3288 L 10.9479 5.8905 L 11.5353 5.4674 L 12.1374 5.0596 L 12.7543 4.667 L 13.3861 4.2899 L 14.0327 3.9282 L 14.6943 3.5821 L 15.3711 3.2516 L 16.063 2.9367 L 16.7705 2.6376 L 17.4937 2.3542 L 18.2329 2.0867 L 18.9887 1.8351 L 19.7613 1.5995 L 20.5516 1.3799 L 21.3603 1.1764 L 22.1883 0.9889 L 23.0368 0.8176 L 23.9076 0.6625 L 24.8025 0.5237 L 25.7244 0.401 L 26.6769 0.2947 L 27.6652 0.2047 L 28.697 0.131 L 29.7848 0.0737 L 30.9513 0.0328 L 32.2486 0.0082 L 34 0 Z\")",
+        "widths": [
+          72.75,
+          72.75,
+          72.75,
+          72.75
+        ],
+        "heights": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "chipWidths": [
+          50,
+          102,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Reduced motion switch toggles without overshoot",
+      "pass": true,
+      "detail": {
+        "maxX": 20
+      }
+    },
+    {
+      "name": "Reduced motion press transitions shorten to at most 140ms",
+      "pass": true
+    }
+  ],
+  "passed": 48,
+  "failed": 0,
+  "listGroups": {
+    "passed": 39,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Actual phone viewport is 393 CSS pixels",
+        "pass": true
+      },
+      {
+        "name": "Single visible row has half-height capsule",
+        "pass": true,
+        "detail": {
+          "id": "single-group",
+          "width": 353,
+          "height": 52,
+          "count": 1,
+          "state": "single",
+          "kind": "pill",
+          "radius": 26,
+          "power": 2
+        }
+      },
+      {
+        "name": "2/3/6 rows keep continuous corners with capped radius",
+        "pass": true
+      },
+      {
+        "name": "Adding rows extends height without increasing radius",
+        "pass": true
+      },
+      {
+        "name": "Continuous corner is actually painted, without a second circular clip",
+        "pass": true,
+        "detail": {
+          "rgb": [
+            255,
+            255,
+            255
+          ]
+        }
+      },
+      {
+        "name": "Ordinary content card uses continuous surface shape, not list capsule",
+        "pass": true
+      },
+      {
+        "name": "Parallel dynamic actions share equal width and height",
+        "pass": true
+      },
+      {
+        "name": "Bulk initialization is idempotent",
+        "pass": true
+      },
+      {
+        "name": "1 to 2 changes capsule to continuous",
+        "pass": true
+      },
+      {
+        "name": "Hidden first row is excluded",
+        "pass": true
+      },
+      {
+        "name": "First visible row has no leading separator",
+        "pass": true
+      },
+      {
+        "name": "3 to 1 restores capsule",
+        "pass": true
+      },
+      {
+        "name": "All hidden empties surface and active geometry",
+        "pass": true
+      },
+      {
+        "name": "An empty group recovers when row is shown",
+        "pass": true
+      },
+      {
+        "name": "Inline display:none is excluded",
+        "pass": true
+      },
+      {
+        "name": "visibility:hidden is excluded without requiring a resize",
+        "pass": true
+      },
+      {
+        "name": "Class-based hidden row is excluded",
+        "pass": true
+      },
+      {
+        "name": "Ancestor visibility changes are observed",
+        "pass": true
+      },
+      {
+        "name": "Wrapped text remains one semantic item and uses a safe tall shape",
+        "pass": true
+      },
+      {
+        "name": "Wrapped text box fits inside shared clip",
+        "pass": true
+      },
+      {
+        "name": "200% font triggers actual row-height remeasurement",
+        "pass": true
+      },
+      {
+        "name": "Multi-row corners remain bounded with large fonts",
+        "pass": true
+      },
+      {
+        "name": "200% text does not cause horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "200% wrapped text fits its continuous clip",
+        "pass": true
+      },
+      {
+        "name": "Removing every node then adding one restores the capsule",
+        "pass": true
+      },
+      {
+        "name": "Rapid batched add/remove converges to actual final state",
+        "pass": true
+      },
+      {
+        "name": "Hide/remove/add resets controls to the new visible item",
+        "pass": true
+      },
+      {
+        "name": "Custom semantic row selector reuses the same engine",
+        "pass": true
+      },
+      {
+        "name": "Destroy removes observers and restores attributes/styles",
+        "pass": true
+      },
+      {
+        "name": "Observers settle without self-triggering feedback loops",
+        "pass": true
+      },
+      {
+        "name": "light list groups fit actual 320px viewport",
+        "pass": true
+      },
+      {
+        "name": "light list groups fit actual 375px viewport",
+        "pass": true
+      },
+      {
+        "name": "light list groups fit actual 393px viewport",
+        "pass": true
+      },
+      {
+        "name": "light list groups fit actual 430px viewport",
+        "pass": true
+      },
+      {
+        "name": "dark list groups fit actual 320px viewport",
+        "pass": true
+      },
+      {
+        "name": "dark list groups fit actual 375px viewport",
+        "pass": true
+      },
+      {
+        "name": "dark list groups fit actual 393px viewport",
+        "pass": true
+      },
+      {
+        "name": "dark list groups fit actual 430px viewport",
+        "pass": true
+      },
+      {
+        "name": "Existing continuous/concentric fixture still passes",
+        "pass": true
+      }
+    ]
+  },
+  "browserCheck": {
+    "passed": 65,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Shape boundary and concentric math in browser",
+        "pass": true
+      },
+      {
+        "name": "Clipped interaction rejects corner and accepts center",
+        "pass": true
+      },
+      {
+        "name": "Resize updates adaptive radius and path",
+        "pass": true
+      },
+      {
+        "name": "All five shapes run actual WebGL",
+        "pass": true
+      },
+      {
+        "name": "High-DPI circle + derivative AA",
+        "pass": true
+      },
+      {
+        "name": "Small highlight softens; large highlight retained",
+        "pass": true
+      },
+      {
+        "name": "Local foreground samples meet their contrast target",
+        "pass": true
+      },
+      {
+        "name": "Clear foreground stays uncompensated",
+        "pass": true
+      },
+      {
+        "name": "Continuous shader follows shared geometry",
+        "pass": true
+      },
+      {
+        "name": "Continuous WebGL alpha and shared clip agree inside/outside",
+        "pass": true
+      },
+      {
+        "name": "Scroll renders new optical frames",
+        "pass": true
+      },
+      {
+        "name": "Large nav pixels preserved light scroll 0",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 0
+        }
+      },
+      {
+        "name": "Large nav pixels preserved light scroll 420",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 420
+        }
+      },
+      {
+        "name": "Large nav pixels preserved light scroll 840",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 840
+        }
+      },
+      {
+        "name": "Large nav pixels preserved dark scroll 0",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 0
+        }
+      },
+      {
+        "name": "Large nav pixels preserved dark scroll 420",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 420
+        }
+      },
+      {
+        "name": "Large nav pixels preserved dark scroll 840",
+        "pass": true,
+        "detail": {
+          "maxChannelDelta": 0,
+          "meanChannelDelta": 0,
+          "viewport": [
+            393,
+            852
+          ],
+          "lens": [
+            348,
+            58
+          ],
+          "dpr": 1,
+          "scrollY": 840
+        }
+      },
+      {
+        "name": "No-WebGL CSS fallback",
+        "pass": true
+      },
+      {
+        "name": "Reduced transparency uses solid surface and hides optics",
+        "pass": true
+      },
+      {
+        "name": "Increased contrast adds boundary",
+        "pass": true
+      },
+      {
+        "name": "Down scroll compacts to actual 156px width",
+        "pass": true
+      },
+      {
+        "name": "Micro scroll does not toggle",
+        "pass": true
+      },
+      {
+        "name": "Reverse scroll expands",
+        "pass": true
+      },
+      {
+        "name": "Keyboard focus expands and lands on visible selection",
+        "pass": true
+      },
+      {
+        "name": "Reduced motion snaps with no spring",
+        "pass": true
+      },
+      {
+        "name": "Final content clears navigation by at least 24px",
+        "pass": true
+      },
+      {
+        "name": "Bottom scroll-edge fades out",
+        "pass": true
+      },
+      {
+        "name": "Disabling restores expanded static width",
+        "pass": true
+      },
+      {
+        "name": "Nested scroll source also refreshes glass texture",
+        "pass": true
+      },
+      {
+        "name": "Nested source reverse expands",
+        "pass": true
+      },
+      {
+        "name": "Tactile repeated pointer confirms correct state",
+        "pass": true
+      },
+      {
+        "name": "Segmented keyboard selection and sliding index",
+        "pass": true
+      },
+      {
+        "name": "Week calendar selection retains shared thumb",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 320",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 375",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 393",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 430",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 768",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 1024",
+        "pass": true
+      },
+      {
+        "name": "shapes no overflow 1440",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 320",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 375",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 393",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 430",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 768",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 1024",
+        "pass": true
+      },
+      {
+        "name": "color no overflow 1440",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 320",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 375",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 393",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 430",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 768",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 1024",
+        "pass": true
+      },
+      {
+        "name": "scroll no overflow 1440",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 320",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 375",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 393",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 430",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 768",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 1024",
+        "pass": true
+      },
+      {
+        "name": "regression no overflow 1440",
+        "pass": true
+      },
+      {
+        "name": "Landscape no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "color 200% text no overflow",
+        "pass": true
+      },
+      {
+        "name": "scroll 200% text no overflow",
+        "pass": true
+      },
+      {
+        "name": "regression 200% text no overflow",
+        "pass": true
+      }
+    ]
+  },
+  "screenshots": [
+    "switch-light-rest.png",
+    "switch-light-pressed.png",
+    "switch-light-drag-mid.png",
+    "switch-light-rebound.png",
+    "rows-light-pressed.png",
+    "segmented-light-pressed.png",
+    "glass-light-rest.png",
+    "glass-light-pressed.png",
+    "glass-light-pill-pressed.png",
+    "card-light.png",
+    "actions-light.png",
+    "switch-dark-rest.png",
+    "switch-dark-pressed.png",
+    "switch-dark-drag-mid.png",
+    "switch-dark-rebound.png",
+    "rows-dark-pressed.png",
+    "segmented-dark-pressed.png",
+    "glass-dark-rest.png",
+    "glass-dark-pressed.png",
+    "glass-dark-pill-pressed.png",
+    "card-dark.png",
+    "actions-dark.png"
+  ],
+  "video": "press-sequence.mp4",
+  "videoFrames": 167
+}

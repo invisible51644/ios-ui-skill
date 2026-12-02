@@ -1,0 +1,14 @@
+PASS Adaptive radii depend on size and role
+PASS Continuous contour and field agree at every sampled boundary
+PASS Curve leaves straight edge with vanishing curvature
+PASS Concentric points follow normals by requested distance
+PASS Circle and capsule retain circular endpoints
+PASS Large nav highlight baseline is unchanged
+PASS Small highlight responds to size, material, curvature, brightness
+PASS Clear background does not receive a compensation scrim
+PASS Mixed black and white is locally compensated to threshold
+PASS Contrast uses linear sRGB luminance
+PASS List groups distinguish a normal single item from 2/3/6 items
+PASS List radii cap with large rows and remain independent of group height
+PASS Empty and over-tall single rows are handled without forcing capsules
+{"passed":13,"failed":0}
